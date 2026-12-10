@@ -290,6 +290,11 @@ defaults:
       path: "" # any file that's not a post will be a "page" layout by default
     values:
       layout: "page"
+  -
+    scope:
+      path: "admin" # CMS login, keep it out of search results
+    values:
+      sitemap: false
 
 # Exclude these files from production site
 exclude:
