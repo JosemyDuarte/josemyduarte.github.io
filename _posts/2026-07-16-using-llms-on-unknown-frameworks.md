@@ -62,3 +62,5 @@ Giving the model eyes, a map, and a memory made the difference. What had been a 
 [Here is the plugin](https://trmnl.com/recipes/249841) finally published:
 
 ![pregnancy-tracker-screenshot](/assets/img/pregnancy-tracker.png)
+
+If you want to try this workflow yourself, the plugins and skills I built are public in [this repository](https://github.com/JosemyDuarte/TRMNLPLugins).
