@@ -1,0 +1,53 @@
+# CLAUDE.md
+
+This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+
+## What this is
+
+Josemy Duarte's personal blog (https://blog.dute.dev), a Jekyll site built on a fork of the [Beautiful Jekyll](https://github.com/daattali/beautiful-jekyll) theme that is periodically synced from upstream. `README.md`, `CHANGELOG.md`, the gemspec, `.github/issue_template.md` and many comments in `_config.yml` are inherited from the theme or only partly adapted.
+
+`release` is the default branch. Every push to it deploys to GitHub Pages (`.github/workflows/jekyll.yml`).
+
+## Commands
+
+There are no tests or linters. A successful build is the check.
+
+```bash
+docker compose up                      # serve on http://localhost:4000 (Ruby 3.1 container)
+```
+
+With a local Ruby (3.1+; the macOS system Ruby is too old):
+
+```bash
+bundle install
+bundle exec jekyll serve               # local server
+bundle exec jekyll build               # what the deploy runs (Ruby 3.1, JEKYLL_ENV=production)
+```
+
+CI (`.github/workflows/ci.yml`, Ruby 3.3) builds against both Jekyll 3.9 and 4.3 through Appraisal, including future-dated posts:
+
+```bash
+bundle exec appraisal install
+bundle exec appraisal jekyll build --future
+bundle exec appraisal jekyll-4 jekyll build --future   # one Jekyll version only
+```
+
+`Gemfile.lock` is not committed. `appraisal install` writes a `gemfiles/` directory that is not ignored by git, so don't commit it.
+
+## Architecture
+
+**Rendering chain.** `_layouts/base.html` declares the site-wide CSS and JS in its own front matter (`common-css`, `common-ext-css`, `common-js`, `common-ext-js`), and `_includes/head.html` and `_includes/footer-scripts.html` emit them. Add global assets there, or through `site-css` / `site-js` in `_config.yml`. `post.html` and `page.html` build on `base.html`.
+
+**Defaults.** `_config.yml` `defaults` assigns `layout: post` (with share buttons and read time, comments off) to posts and `layout: page` to everything else.
+
+**Home page.** `index.html` renders the paginated post list itself. `_layouts/home.html` is the theme's version and no page uses it, so editing it changes nothing on the site.
+
+**Posts.** `_posts/YYYY-MM-DD-slug.md`, in English or Spanish. The permalink is `/:year-:month-:day-:title/`, so renaming a file breaks its published URL. Front matter follows recent posts: `title`, `subtitle`, `date`, `image`, `share-img`, `tags`, `published`. `image` is the thumbnail on the home page; social cards read `share-img` and ignore `image`.
+
+**CMS.** `admin/` is a Netlify CMS editor that commits to `release`. The fields in `admin/config.yml` mirror post front matter, so change both together. `admin/` is kept out of the sitemap.
+
+**Generated data.** `assets/data/searchcorpus.json` is a Liquid template that builds the index for the navbar search (`_includes/search.html`). `feed.xml` and `tags.html` are generated the same way.
+
+**Publishing surface.** Jekyll copies any file it doesn't recognize into the site. Add new repo-only files and directories to `exclude` in `_config.yml`.
+
+**URLs.** The deploy and CI builds override `baseurl`, so link internal paths with `relative_url` or `absolute_url`.
