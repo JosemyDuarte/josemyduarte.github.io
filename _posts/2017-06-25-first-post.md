@@ -7,5 +7,6 @@ tags:
 published: true
 date: '2017-06-25'
 subtitle: Yohooo!
+share-description: "Primer post del blog de Josemy Duarte, un espacio para compartir experiencias sobre programación, desarrollo de software y nuevas tecnologías."
 ---
 Este post marca el inicio de algo importante, algo impresionante: mi blog!

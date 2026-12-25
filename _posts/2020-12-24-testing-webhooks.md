@@ -3,6 +3,7 @@ layout: post
 published: true
 title: 'Automating webhook tests'
 subtitle: 'Testcontainers + Ngrok + Docker'
+share-description: "How to automate tests that wait for a webhook, using Testcontainers to manage Docker containers and ngrok to expose your machine to the Internet."
 date: '2020-12-24'
 image: /assets/img/testcontainer-logo.png
 share-img: /assets/img/testcontainer-logo.png

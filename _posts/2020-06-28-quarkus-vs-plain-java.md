@@ -3,6 +3,7 @@ layout: post
 published: true
 title: 'AWS Lambda: Quarkus vs Plain Java'
 subtitle: 'Benchmark expirement'
+share-description: "A small AWS Lambda benchmark comparing Quarkus on Java 11 with plain Java 8: cold start, memory, speed and package size with a DynamoDB query."
 date: '2020-06-28'
 image: /assets/img/quarkus_logo.png
 share-img: /assets/img/quarkus_logo.png
