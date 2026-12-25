@@ -1,5 +1,6 @@
 ---
 layout: post
+language: es
 published: true
 title: '¿Como mantener actualizado el entorno de múltiples desarrolladores?'
 subtitle: git hooks

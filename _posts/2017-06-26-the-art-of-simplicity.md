@@ -1,5 +1,6 @@
 ---
 layout: post
+language: es
 title: El arte de la simplicidad
 subtitle: Código simple == Código de calidad
 date: 2017-06-26

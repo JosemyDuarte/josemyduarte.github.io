@@ -1,5 +1,6 @@
 ---
 layout: post
+language: es
 published: true
 title: 'Programadores: ¿Crear o Mantener?'
 subtitle: Makers vs Menders
