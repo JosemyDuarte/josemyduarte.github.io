@@ -1,5 +1,6 @@
 ---
 layout: post
+language: es
 title: First post!
 image: /assets/img/hello_world.jpeg
 tags:

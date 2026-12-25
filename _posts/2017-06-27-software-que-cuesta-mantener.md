@@ -1,5 +1,6 @@
 ---
 layout: post
+language: es
 published: true
 title: Software que cuesta mantener
 date: '2017-06-27'

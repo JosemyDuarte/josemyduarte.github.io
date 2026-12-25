@@ -10,7 +10,7 @@ published: true
 
 <div class="posts-list">
   {% for post in paginator.posts %}
-  <article class="post-preview">
+  <article class="post-preview"{% if post.language %} lang="{{ post.language }}"{% endif %}>
     <a href="{{ post.url | relative_url }}">
       <h2 class="post-title">{{ post.title }}</h2>
 
@@ -21,7 +21,7 @@ published: true
       {% endif %}
     </a>
 
-    <p class="post-meta">
+    <p class="post-meta" lang="en">
       Posted on {{ post.date | date: site.date_format }}
     </p>
 

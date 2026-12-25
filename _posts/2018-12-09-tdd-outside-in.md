@@ -1,5 +1,6 @@
 ---
 layout: post
+language: es
 published: true
 title: 'TDD Estilo Londres'
 subtitle: Test Driven Design

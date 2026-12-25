@@ -1,5 +1,6 @@
 ---
 layout: post
+language: es
 published: true
 title: 'Errores de novato'
 subtitle: Evitando NullPointerExceptions
