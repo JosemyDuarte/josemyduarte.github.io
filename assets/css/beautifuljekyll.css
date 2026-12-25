@@ -1079,6 +1079,9 @@ pre {
 #search-message {
   margin: 1rem 0;
 }
+#search-message a {
+  text-decoration: underline;
+}
 #search-results-container {
   list-style: none;
   margin: 0;
