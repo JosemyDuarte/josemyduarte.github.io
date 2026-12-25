@@ -2,7 +2,7 @@
 layout: page
 title: About me
 subtitle: A few words to describe me
-share-description: "Josemy Duarte is a software engineer working on backend, cloud and DevOps. Read about his background, his interests and why he writes this blog."
+share-description: "Josemy Duarte is a software engineer interested in backend, cloud and DevOps. Read about his background, his interests and why he writes this blog."
 published: true
 ---
 
