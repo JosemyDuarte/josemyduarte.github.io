@@ -1,0 +1,167 @@
+/* Dark mode, for visitors whose system asks for it. Loaded after the theme so it can override the
+   colours the theme and Bootstrap hard-code. The logo's dark, the ink of the light theme, is the
+   surface here; the page is a deeper shade of it and the links a lighter tint of the logo's blue. */
+
+/* Printed pages stay dark on white, hence this and "screen" below */
+:root {
+  color-scheme: light;
+}
+
+@media screen and (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+
+    --page-col: #151E22; /* also the theme-color in _includes/head.html */
+    --surface-col: #263238;
+    --text-col: #D3DCE0;
+    --mid-col: #9BAAB2;
+    --link-col: #82B1FF;
+    --hover-col: #B5D0FF;
+    --rule-col: #3A4A52;
+    --control-col: #738590; /* borders that show where a control is, 3:1 or more on the page */
+
+    --navbar-col: var(--page-col);
+    --navbar-text-col: var(--text-col);
+    --navbar-border-col: var(--rule-col);
+    --footer-col: var(--page-col);
+    --footer-text-col: var(--mid-col);
+    --footer-link-col: var(--text-col);
+    --footer-hover-col: var(--hover-col);
+  }
+
+  /* !important because the light outline has it too */
+  :focus-visible {
+    outline-color: var(--link-col) !important;
+  }
+
+  /* Transparent diagrams are drawn in dark ink, so they keep a white background */
+  .blog-post img {
+    background-color: #FFF;
+  }
+
+  /* --- Secondary text --- */
+
+  .blog-post .caption,
+  .post-year h2,
+  .post-year time,
+  .post-year-subtitle,
+  .topic-count,
+  .post-nav-label,
+  .highlight pre.lineno {
+    color: var(--mid-col);
+  }
+
+  /* --- Lines --- */
+
+  hr,
+  footer,
+  table tr,
+  table tr th,
+  table tr td,
+  .post-preview,
+  .post-year,
+  .post-nav,
+  .blog-post blockquote,
+  .highlight > pre,
+  .highlight pre.lineno {
+    border-color: var(--rule-col);
+  }
+  .pagination .page-item .page-link {
+    border-color: var(--control-col);
+  }
+
+  /* --- Surfaces --- */
+
+  .jumbotron,
+  table tr:nth-child(2n) {
+    background-color: var(--surface-col);
+  }
+
+  .btn-primary {
+    background-color: #1667E3;
+    border-color: #1667E3;
+  }
+
+  .box-note,
+  .box-warning,
+  .box-error,
+  .box-success {
+    background-color: var(--surface-col);
+    border-top-color: var(--rule-col);
+    border-right-color: var(--rule-col);
+    border-bottom-color: var(--rule-col);
+  }
+
+  /* --- Search --- */
+
+  #nav-search-input,
+  #nav-search-input:focus {
+    color: var(--text-col);
+    background: var(--surface-col);
+    border-color: var(--control-col);
+    box-shadow: none;
+  }
+  #nav-search-input:focus {
+    border-color: var(--link-col);
+    outline: 1px solid var(--link-col);
+  }
+  #nav-search-input::placeholder,
+  #nav-search-exit,
+  #search-results-container span {
+    color: var(--mid-col);
+  }
+  #nav-search-exit:hover,
+  #search-results-container .search-title {
+    color: var(--text-col);
+  }
+  #search-results-container a:hover .search-title,
+  #search-results-container a:focus .search-title {
+    color: var(--link-col);
+  }
+  #search-results-container li {
+    border-color: var(--rule-col);
+  }
+
+  /* --- Code: the hues of the light theme, lightened to 4.5:1 or more on the surface --- */
+
+  code,
+  pre {
+    color: var(--text-col);
+  }
+  code,
+  .highlight > pre {
+    background-color: var(--surface-col);
+  }
+  pre code {
+    background-color: transparent;
+  }
+
+  /* Comments, output, prompts and other quiet text */
+  .highlight .c, .highlight .c1, .highlight .cm, .highlight .cp, .highlight .cs,
+  .highlight .gh, .highlight .go, .highlight .gp, .highlight .gu,
+  .highlight .bp, .highlight .nn { color: var(--mid-col) }
+
+  /* Strings */
+  .highlight .s, .highlight .s1, .highlight .s2, .highlight .sb, .highlight .sc, .highlight .sd,
+  .highlight .se, .highlight .sh, .highlight .si, .highlight .sx { color: #FF9EB3 }
+  .highlight .sr { color: #8FD49A }
+  .highlight .ss { color: #F0A3D2 }
+
+  /* Numbers, attributes, constants and variables */
+  .highlight .m, .highlight .mf, .highlight .mh, .highlight .mi, .highlight .mo, .highlight .il,
+  .highlight .na, .highlight .no,
+  .highlight .nv, .highlight .vc, .highlight .vg, .highlight .vi { color: #6CCFC9 }
+
+  /* Other names */
+  .highlight .nf, .highlight .ne { color: #FFAB91 }
+  .highlight .nc, .highlight .kt { color: #AEBFF2 }
+  .highlight .nt { color: #82B1FF }
+  .highlight .nb { color: #7CCBF0 }
+  .highlight .ni { color: #DDA8EA }
+
+  /* Errors and diffs */
+  .highlight .gr, .highlight .gt { color: #FFAB91 }
+  .highlight .err { color: #FFC9C4; background-color: #5C2B30 }
+  .highlight .gd, .highlight .gd .x { color: #FFD9DC; background-color: #5C2B30 }
+  .highlight .gi, .highlight .gi .x { color: #CFF3D6; background-color: #1F4D35 }
+}

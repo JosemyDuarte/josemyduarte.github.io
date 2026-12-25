@@ -46,6 +46,8 @@ bundle exec appraisal jekyll-4 jekyll build --future   # one Jekyll version only
 
 **Logo.** `assets/img/logo.svg` is the mark in the navbar and `favicon.svg` the same mark on a blue tile. When the logo changes, export `favicon.ico` (16, 32 and 48px) and `apple-touch-icon.png` (180px, square corners) from the tile, and redraw `assets/img/social-card.png`, the social card for pages without a `share-img`. The card is 1200x630 with everything inside the middle 630px, because some apps crop it to a square.
 
+**Dark mode.** Follows the system setting only. `assets/css/dark.css` loads after the theme and overrides its colours, so a colour hard-coded in any other stylesheet needs a dark counterpart there; the theme's CSS variables don't. Text must pass 4.5:1 on both `--page-col` and `--surface-col`. The navbar uses `logo-dark.svg`, so change it with `logo.svg`.
+
 **Structured data.** `_includes/structured-data.html` emits JSON-LD: `BlogPosting` on posts and `WebSite` on the home page. Set `last-updated` in the front matter when revising a post; it feeds `dateModified`, `article:modified_time` and the visible "Last updated" date.
 
 **Home page.** `index.html` renders the paginated post list itself. `_layouts/home.html` is the theme's version and no page uses it, so editing it changes nothing on the site.

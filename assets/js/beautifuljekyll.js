@@ -8,6 +8,9 @@ let BeautifulJekyllJS = {
   init : function() {
     setTimeout(BeautifulJekyllJS.initNavbar, 10);
 
+    // The navbar changes color with the system's light or dark mode
+    window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", BeautifulJekyllJS.initNavbar);
+
     // Shorten the navbar after scrolling a little bit down
     $(window).scroll(function() {
         if ($(".navbar").offset().top > 50) {

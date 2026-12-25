@@ -3,7 +3,7 @@
   {%- if site.title-img -%}
     <a class="navbar-brand navbar-brand-logo" href="{{ '/' | absolute_url }}"><img alt="{{ site.title }} Logo" src="{{ site.title-img | relative_url}}"/></a>
   {%- elsif site.title -%}
-    <a class="navbar-brand" href="{{ '/' | absolute_url }}">{% if site.logo %}<img class="navbar-logo" src="{{ site.logo | relative_url }}" alt="" width="28" height="28">{% endif %}{{ site.author | default: site.title }}</a>
+    <a class="navbar-brand" href="{{ '/' | absolute_url }}">{% if site.logo %}<picture>{% if site.logo-dark %}<source srcset="{{ site.logo-dark | relative_url }}" media="screen and (prefers-color-scheme: dark)">{% endif %}<img class="navbar-logo" src="{{ site.logo | relative_url }}" alt="" width="28" height="28"></picture>{% endif %}{{ site.author | default: site.title }}</a>
   {%- endif -%}
 
   {% if site.post_search %}
