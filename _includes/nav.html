@@ -1,20 +1,10 @@
-<nav class="navbar navbar-expand-xl navbar-light fixed-top navbar-custom {% if page.nav-short %}top-nav-short-permanent{% else %}top-nav-regular{% endif %}">
+<nav class="navbar navbar-expand navbar-light fixed-top navbar-custom {% if page.nav-short %}top-nav-short-permanent{% else %}top-nav-regular{% endif %}">
 
   {%- if site.title-img -%}
     <a class="navbar-brand navbar-brand-logo" href="{{ '/' | absolute_url }}"><img alt="{{ site.title }} Logo" src="{{ site.title-img | relative_url}}"/></a>
   {%- elsif site.title -%}
     <a class="navbar-brand" href="{{ '/' | absolute_url }}">{% if site.logo %}<img class="navbar-logo" src="{{ site.logo | relative_url }}" alt="" width="28" height="28">{% endif %}{{ site.author | default: site.title }}</a>
   {%- endif -%}
-
-  {% if site.post_search %}
-  <button type="button" id="nav-search-button" class="nav-search-open d-xl-none" aria-label="Search">
-    <span class="fa fa-search" aria-hidden="true"></span>
-  </button>
-  {% endif %}
-
-  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#main-navbar" aria-controls="main-navbar" aria-expanded="false" aria-label="Toggle navigation">
-    <span class="navbar-toggler-icon"></span>
-  </button>
 
   <div class="collapse navbar-collapse" id="main-navbar">
     <ul class="navbar-nav ml-auto">
@@ -31,13 +21,14 @@
             </div>
           </li>
         {% else %}
-          <li class="nav-item">
+          {%- comment %} The site name links home too, so phones have room for the rest {% endcomment %}
+          <li class="nav-item{% if link[0] == 'Home' %} d-none d-md-block{% endif %}">
             <a class="nav-link" href="{{ link[1] | relative_url }}">{{ link[0] }}</a>
           </li>
         {%- endif -%}
       {%- endfor -%}
       {% if site.post_search %}
-        <li class="nav-item d-none d-xl-block">
+        <li class="nav-item">
           <button type="button" class="nav-link nav-search-open" id="nav-search-link" title="Search" aria-label="Search">
             <span id="nav-search-icon" class="fa fa-search" aria-hidden="true"></span>
           </button>

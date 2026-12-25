@@ -109,6 +109,12 @@ hr.small {
   display: none;
 }
 
+/* One visible outline for everything reached with the keyboard */
+:focus-visible {
+  outline: 2px solid #1667E3 !important;
+  outline-offset: 2px;
+}
+
 ::-moz-selection {
   color: var(--page-col);
   background-color: var(--hover-col);
@@ -205,9 +211,7 @@ img {
 }
 
 .navbar-custom .navbar-nav .nav-item {
-  text-transform: uppercase;
-  font-size: 0.8125rem;
-  letter-spacing: 0.0625rem;
+  font-size: 0.9375rem;
 }
 
 .navbar-custom .navbar-nav .nav-link {
@@ -221,6 +225,9 @@ img {
   font-weight: 800;
   color: var(--navbar-text-col);
 }
+.navbar-custom .navbar-nav .nav-link {
+  font-weight: 600;
+}
 
 .navbar-logo {
   margin-right: 0.5rem;
@@ -231,19 +238,6 @@ img {
   .navbar-logo {
     display: none;
   }
-}
-
-.navbar-toggler {
-  font-size: 1rem;
-  margin: 0.5rem 0;
-}
-.navbar-custom .navbar-toggler:focus,
-.navbar-custom .navbar-toggler:hover {
-  background-color: initial;
-}
-
-.navbar-custom .navbar-toggler[aria-expanded="true"] {
-  background-color: rgba(0, 0, 0, 0.2);
 }
 
 .dropdown-toggle::after {
@@ -260,12 +254,12 @@ img {
     height: 3.125rem;
   }
 
-  .navbar-expand-xl .navbar-nav .nav-link {
+  .navbar-expand .navbar-nav .nav-link {
     padding-left: 0.9375rem;
     padding-right: 0.9375rem;
   }
 
-  .navbar-expand-xl .navbar-nav .nav-item:not(.dropdown):last-child .nav-link {
+  .navbar-expand .navbar-nav .nav-item:not(.dropdown):last-child .nav-link {
     padding-right: 0;
   }
 }
@@ -321,28 +315,6 @@ img {
   }
 }
 
-@media (max-width: 1199px) {
-  .navbar-custom .navbar-collapse {
-    border-top: 1px solid var(--navbar-border-col);
-    margin: 0 -1rem;
-  }
-
-  .navbar-custom .navbar-nav {
-    padding: 0.5rem 0;
-  }
-
-  .navbar-custom .navbar-nav .nav-link {
-    padding: 0.675rem 0 0.675rem 1rem;
-  }
-
-  .navbar-custom .nav-item.dropdown.show {
-    background: rgba(0, 0, 0, 0.2);
-  }
-
-  .navbar-custom .nav-item.dropdown .dropdown-menu .dropdown-item {
-    padding-left: 2rem;
-  }
-}
 .navbar-custom .navbar-brand:hover,
 .navbar-custom .navbar-brand:focus ,
 .navbar-custom .navbar-nav .nav-link:hover,
@@ -500,6 +472,7 @@ footer .footer-custom-content {
 }
 
 .post-preview a {
+  display: block; /* so the focus outline is one box around the title and subtitle */
   text-decoration: none;
   font-family: var(--header-font);
   color: var(--text-col);
@@ -1116,15 +1089,4 @@ pre {
 #nav-search-link {
   background: none;
   border: 0;
-}
-#nav-search-button {
-  margin-left: auto;
-  margin-right: 0.5rem;
-  padding: 0.5rem 0.75rem;
-  background: none;
-  border: 0;
-  color: var(--navbar-text-col);
-}
-#nav-search-button:hover {
-  color: var(--hover-col);
 }
