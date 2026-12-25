@@ -2,7 +2,7 @@
 layout: post
 language: es
 published: true
-title: '¿Como mantener actualizado el entorno de múltiples desarrolladores?'
+title: '¿Cómo mantener actualizado el entorno de múltiples desarrolladores?'
 share-title: "Git hooks para sincronizar entornos de desarrollo"
 subtitle: git hooks
 share-description: "Cómo usar un git hook post-merge para actualizar automáticamente el fichero hosts y las variables de entorno de todos los desarrolladores."
