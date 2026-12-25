@@ -109,6 +109,10 @@ share-links-active:
 # Add the website title to the title of every page
 title-on-all-pages: true
 
+# Text to add when title-on-all-pages is true, kept short so search results don't cut off the page title.
+# The full website title is used if this is not set.
+title-suffix: "Josemy Duarte"
+
 # Excerpt word length - Truncate the excerpt of each post on the feed page to the specified number of words
 excerpt_length: 50
 

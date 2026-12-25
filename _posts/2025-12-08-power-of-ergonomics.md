@@ -2,6 +2,7 @@
 layout: post
 title: Posture, productivity and prevention
 subtitle: Once constrained by tools, now empowered by them
+share-description: "How a back injury and constant tension led me to a Herman Miller Embody chair and a ZSA Moonlander split keyboard, and what changed afterwards."
 date: 2025-12-08
 image: /assets/img/ergonomics-post.png
 share-img: /assets/img/ergonomics-post.png

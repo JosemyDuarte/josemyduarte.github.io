@@ -2,6 +2,7 @@
 layout: post
 title: El arte de la simplicidad
 subtitle: Código simple == Código de calidad
+share-description: "Apuntes de la charla de Venkat Subramaniam en la JBCNConf 2017: por qué el código simple es más claro, menos propenso a bugs y fácil de mantener."
 date: 2017-06-26
 bigimg: /assets/img/simple-art.jpg
 published: true

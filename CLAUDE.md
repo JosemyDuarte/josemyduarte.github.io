@@ -44,6 +44,8 @@ bundle exec appraisal jekyll-4 jekyll build --future   # one Jekyll version only
 
 **Posts.** `_posts/YYYY-MM-DD-slug.md`, in English or Spanish. The permalink is `/:year-:month-:day-:title/`, so renaming a file breaks its published URL. Front matter follows recent posts: `title`, `subtitle`, `date`, `image`, `share-img`, `tags`, `published`. `image` is the thumbnail on the home page; social cards read `share-img` and ignore `image`.
 
+**Search snippets.** `_includes/head.html` builds the meta description from `share-description`, falling back to `subtitle` and then to the raw page source, which exposes Liquid on template pages. Give every post and page a `share-description` of 120-155 characters. `share-title` replaces a long `title` in the `<title>` tag and social cards only; `title-suffix` in `_config.yml` is appended to it.
+
 **CMS.** `admin/` is a Netlify CMS editor that commits to `release`. The fields in `admin/config.yml` mirror post front matter, so change both together. `admin/` is kept out of the sitemap.
 
 **Generated data.** `assets/data/searchcorpus.json` is a Liquid template that builds the index for the navbar search (`_includes/search.html`). `feed.xml` and `tags.html` are generated the same way.

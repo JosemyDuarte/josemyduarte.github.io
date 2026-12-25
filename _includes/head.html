@@ -18,7 +18,7 @@
 
   {% capture title %}
     {%- if site.title and site.title-on-all-pages and (site_title != pagetitle) -%}
-      {{ pagetitle }} | {{ site.title }}
+      {{ pagetitle }} | {{ site.title-suffix | default: site.title | strip_html | xml_escape }}
     {%- else -%}
       {{ pagetitle }}
     {%- endif -%}

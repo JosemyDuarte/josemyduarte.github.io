@@ -3,6 +3,7 @@ layout: post
 published: true
 title: 'TDD Estilo Londres'
 subtitle: Test Driven Design
+share-description: "Qué es el TDD estilo Londres (outside-in), en qué se diferencia del estilo Chicago o Detroit y mi experiencia al practicarlo con un kata."
 date: '2018-12-09'
 image: /assets/img/london-logo.png
 share-img: /assets/img/doubleloop.png

@@ -2,6 +2,7 @@
 layout: post
 title: Lessons from My Journey with Flutter Development
 subtitle: Metrics, Errors, and State Management
+share-description: "What I learned building my first mobile app with Flutter: designing a simple UI, managing state across screens, and tracking errors and metrics."
 date: 2024-03-18
 image: /assets/img/flutter-logo.jpg
 share-img: /assets/img/flutter-logo.jpg
