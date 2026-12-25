@@ -2,11 +2,11 @@
 layout: page
 title: About me
 subtitle: Software engineer interested in backend, cloud and DevOps
-share-description: "Josemy Duarte is a software engineer interested in backend, cloud and DevOps. Read about his background, his interests and why he writes this blog."
+share-description: "Josemy Duarte is a software engineer interested in backend, cloud and DevOps. Read about his background and why he writes this blog."
 published: true
 ---
 
-I'm Josemy Duarte. On this blog I write about what I learn building software: Go, Java, AWS, testing and, lately, AI.
+I'm Josemy Duarte. I write here about what I learn building software. Most posts are about Go, Java, AWS and testing, and lately I also write about AI.
 
 For my professional background, see my [LinkedIn](https://www.linkedin.com/in/josemyduarte/). If you have a question, [send me an email](mailto:{{ site.social-network-links.email }}).
 

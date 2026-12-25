@@ -97,7 +97,7 @@ social-network-links:
 
 # If you want your website to generate an RSS feed, provide a description
 # The URL for the feed will be https://<your_website>/feed.xml
-rss-description: Practical articles on Go, AWS, DevOps, testing, AI, and building reliable software
+rss-description: Posts by Josemy Duarte about Go, Java, AWS, DevOps, testing and AI
 
 ###########################
 # --- General options --- #
