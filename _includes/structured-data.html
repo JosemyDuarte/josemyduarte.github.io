@@ -35,13 +35,13 @@ Values go through jsonify, so they must be the raw front matter and not the esca
     {%- if sd_description != '' %}
     "description": {{ sd_description | jsonify }},
     {%- endif %}
-    {%- if page.share-img %}
+    {%- if page.share-img and page.share-img != '' %}
     "image": {{ page.share-img | absolute_url | jsonify }},
     {%- endif %}
     "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
     "dateModified": {{ page.last-updated | default: page.date | date_to_xmlschema | jsonify }},
     {%- if page.tags.size > 0 %}
-    "keywords": {{ page.tags | jsonify }},
+    "keywords": {{ page.tags | jsonify | replace: '</', '<\/' }},
     {%- endif %}
     "inLanguage": {{ sd_language | jsonify }},
     "url": {{ page.url | absolute_url | jsonify }},
