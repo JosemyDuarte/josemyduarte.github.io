@@ -42,7 +42,7 @@ bundle exec appraisal jekyll-4 jekyll build --future   # one Jekyll version only
 
 **Defaults.** `_config.yml` `defaults` assigns `layout: post` (with share buttons and read time, comments off) to posts and `layout: page` to everything else.
 
-**Logo.** `assets/img/logo.svg` is the mark in the navbar and `favicon.svg` the same mark on a blue tile. `favicon.ico`, `apple-touch-icon.png` and `assets/img/social-card.png` (the social card for pages without a `share-img`) are exported from them, so regenerate all three when the logo changes.
+**Logo.** `assets/img/logo.svg` is the mark in the navbar and `favicon.svg` the same mark on a blue tile. When the logo changes, export `favicon.ico` (16, 32 and 48px) and `apple-touch-icon.png` (180px, square corners) from the tile, and redraw `assets/img/social-card.png`, the social card for pages without a `share-img`. The card is 1200x630 with everything inside the middle 630px, because some apps crop it to a square.
 
 **Structured data.** `_includes/structured-data.html` emits JSON-LD: `BlogPosting` on posts and `WebSite` on the home page. Set `last-updated` in the front matter when revising a post; it feeds `dateModified`, `article:modified_time` and the visible "Last updated" date.
 
