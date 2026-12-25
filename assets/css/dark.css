@@ -29,6 +29,13 @@
     --footer-hover-col: var(--hover-col);
   }
 
+  /* The light blue is too close to the text colour to stand out without an underline */
+  .blog-post a,
+  main p a {
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+  }
+
   /* !important because the light outline has it too */
   :focus-visible {
     outline-color: var(--link-col) !important;
