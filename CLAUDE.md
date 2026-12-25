@@ -56,7 +56,7 @@ bundle exec appraisal jekyll-4 jekyll build --future   # one Jekyll version only
 
 **CMS.** `admin/` is a Netlify CMS editor that commits to `release`. The fields in `admin/config.yml` mirror post front matter, so change both together. `admin/` is kept out of the sitemap.
 
-**Generated data.** `assets/data/searchcorpus.json` is a Liquid template that builds the index for the navbar search (`_includes/search.html`). `feed.xml` and `tags.html` are generated the same way.
+**Generated data.** `assets/data/searchcorpus.json` is a Liquid template that builds the index for the navbar search, including the full text of every post. `assets/js/search.js` downloads it when search first opens, then matches and ranks the posts. `feed.xml` and `tags.html` are generated the same way.
 
 **Publishing surface.** Jekyll copies any file it doesn't recognize into the site. Add new repo-only files and directories to `exclude` in `_config.yml`.
 
