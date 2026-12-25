@@ -21,7 +21,9 @@
   };
 
   const words = function(text) {
-    return fold(text).split(/[^\p{L}\p{N}+#]+/u).filter(Boolean);
+    return fold(text).split(/[^\p{L}\p{N}+#]+/u).map(function(word) {
+      return word.replace(/^[+#]+/, "");
+    }).filter(Boolean);
   };
 
   const isWordChar = function(c) {
