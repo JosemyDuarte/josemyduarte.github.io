@@ -39,13 +39,16 @@ navbar-links:
 
 # Image to show in the navigation bar - works best with a square image
 # Remove this parameter if you don't want an image in the navbar
-#avatar: "/assets/img/jd-logo.png"
+#avatar: "/assets/img/logo.svg"
 
 # By default, the image is cut into a circle. You can disable this behaviour by setting 'round-avatar: false'
 round-avatar: true
 
 # Image for social cards on pages that don't set their own share-img
-default-share-img: "/assets/img/jd-logo.png"
+default-share-img: "/assets/img/social-card.png"
+
+# Small logo shown next to the name in the navigation bar
+logo: "/assets/img/logo.svg"
 
 # If you want to have an image logo in the top-left corner instead of having the title of the website,
 # then specify the following parameter

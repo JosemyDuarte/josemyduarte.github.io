@@ -38,6 +38,8 @@ bundle exec appraisal jekyll-4 jekyll build --future   # one Jekyll version only
 
 **Rendering chain.** `_layouts/base.html` declares the site-wide CSS and JS in its own front matter (`common-css`, `common-ext-css`, `common-js`, `common-ext-js`), and `_includes/head.html` and `_includes/footer-scripts.html` emit them. Add global assets there, or through `site-css` / `site-js` in `_config.yml`. `post.html` and `page.html` build on `base.html`.
 
+**Logo.** `assets/img/logo.svg` is the mark in the navbar and `favicon.svg` the same mark on a blue tile. `favicon.ico`, `apple-touch-icon.png` and `assets/img/social-card.png` (the social card for pages without a `share-img`) are exported from them, so regenerate all three when the logo changes.
+
 **Languages.** Pages are marked `lang="en"` unless their front matter sets `language`. Spanish posts need `language: es`; the home page and tag index use it to mark their entries too.
 
 **Defaults.** `_config.yml` `defaults` assigns `layout: post` (with share buttons and read time, comments off) to posts and `layout: page` to everything else.
