@@ -1003,7 +1003,7 @@ pre {
 
 /* Keeps lines of text under about 80 characters. The padding is Bootstrap's column gutter. */
 .post-column {
-  max-width: calc(41rem + 30px);
+  max-width: calc(44rem + 30px);
   margin: 0 auto;
 }
 .blog-post li {
