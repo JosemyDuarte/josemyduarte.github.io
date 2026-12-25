@@ -29,7 +29,7 @@ Choosing the [Herman Miller Embody](https://store.hermanmiller.com/office-chairs
 
 When the Embody finally arrived, it felt instantly better. Yet, skepticism lingered. Was this what a premium chair should feel like, or was I just trying to justify the cost to myself? But after my first full day of work, the difference was undeniable. That evening, I didn't feel tense; I wasn't carrying bricks. That doubt vanished completely. I saw that the chair, unlike my old one, was engineered to make bad posture uncomfortable, gently guiding me toward a position that protected me. I felt the profound relief and conviction that the investment had paid off in a way no cheap chair ever could. Four years later, it’s still like new, a daily reminder that avoiding pain is worth the cost.
 
-![hm-embody-chair](/assets/img/embody-chair.png)
+![Yellow Herman Miller Embody office chair in front of shelves of synthesizers](/assets/img/embody-chair.webp){: width="850" height="1349" loading="lazy"}
 
 ## Keyboard
 
@@ -45,4 +45,4 @@ I felt an immense sense of pride for sticking with the training. The fear of hav
 
 I combine this split keyboard with a magic trackpad in the middle that, at least for me, it's the perfect combination for comfort and productivity.
 
-![zsa-moonlander-keyboard](/assets/img/zsa-moonlander-keyboard.png)
+![ZSA Moonlander split keyboard with both halves angled outwards and wrist rests attached](/assets/img/zsa-moonlander-keyboard.webp){: width="1211" height="511" loading="lazy"}

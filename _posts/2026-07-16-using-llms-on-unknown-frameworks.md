@@ -62,6 +62,6 @@ Giving the model eyes, a map, and a memory made the difference. What had been a 
 
 [Here is the plugin](https://trmnl.com/recipes/249841) finally published:
 
-![pregnancy-tracker-screenshot](/assets/img/pregnancy-tracker.png)
+![Pregnancy Tracker plugin on a TRMNL display: week 31, 62 days to go, a 74% progress bar, due date and baby size](/assets/img/pregnancy-tracker.webp){: width="2254" height="1448" loading="lazy"}
 
 If you want to try this workflow yourself, the plugins and skills I built are public in [this repository](https://github.com/JosemyDuarte/TRMNLPLugins).

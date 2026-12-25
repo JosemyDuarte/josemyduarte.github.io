@@ -26,11 +26,11 @@ I developed two simple projects: one with Java 8 with the default DynamoDB clien
 
 ### Plain Java 8
 
-![Java8LambdaCloudwatch](/assets/img/java-lambda-cloudwatch.png)
+![CloudWatch logs of the plain Java 8 Lambda: 24,796 ms for the first request, then between 386 and 549 ms](/assets/img/java-lambda-cloudwatch.webp){: width="2774" height="985" loading="lazy"}
 
 ### Quarkus Java 11
 
-![Java8LambdaCloudwatch](/assets/img/quarkus-lambda-cloudwatch.png)
+![CloudWatch logs of the Quarkus Lambda: 8,906 ms for the first request, then between 399 and 679 ms](/assets/img/quarkus-lambda-cloudwatch.webp){: width="2782" height="1340" loading="lazy"}
 
 So, in terms of cold start, we can appreciate that for the first request Plain Java 8 took almost **24800ms** to finish while Quarkus did it in less than half with **9000ms**.
 
@@ -42,7 +42,7 @@ Yeah, I know, probably I should try making 1K requests and take the average or p
 
 Another point to take into consideration is the size of the package uploaded to AWS. We can appreciate that in this case, Quarkus is heavier than Plain Java 8.
 
-![PackageSizeOfLambdaFunctions](/assets/img/aws-lambdas-details.png)
+![AWS Lambda list showing a code size of 7.5 MB for plain Java 8 and 11.5 MB for Quarkus on Java 11](/assets/img/aws-lambdas-details.webp){: width="1448" height="264" loading="lazy"}
 
 I know there is a feature in Quarkus that allows us to produce a native app, which could have a faster cold start, but so far I have not been able to get it to work with AWS Lambda. When I make it work I will publish my findings.
 

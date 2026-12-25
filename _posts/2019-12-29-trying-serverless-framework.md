@@ -124,13 +124,13 @@ To run our function locally we need to execute:
 
 That command will list all the functions deployed with the corresponding path. We'll have a server listening for our request in **localhost** over the port **3000** and with a route for the `find` function.
 
-![serverless command](/assets/img/serverless-command.png)
+![Terminal running serverless offline, with the POST /find route listening on localhost port 3000](/assets/img/serverless-command.webp){: width="1292" height="746" loading="lazy"}
 
 Now, lets expose this to the internet so our Telegram Bot can make calls to our function. For that we'll use Ngrok. Just execute:
 
 ```ngrok http 3000```
 
-![ngrok](/assets/img/ngrok.png)
+![Terminal running ngrok, which forwards a public HTTPS URL to localhost port 3000](/assets/img/ngrok.webp){: width="1292" height="546" loading="lazy"}
 
 We will take the HTTPS url that it gives us (it's different for every execution) in this case [https://bbdfb6d3.ngrok.io](https://bbdfb6d3.ngrok.io) and our Telegram Bot Token and we will make a request to the following URL to set the Webhook URL for the Telegram bot:
 
@@ -138,11 +138,11 @@ We will take the HTTPS url that it gives us (it's different for every execution)
 
 It's important to use the HTTPS version of the URL, without encryption Telegram won't accept it. And if we get a screen like this, we know everything went well:
 
-![webhook](/assets/img/telegram-webhook.png)
+![JSON response from Telegram with ok set to true and the description "Webhook was set"](/assets/img/telegram-webhook.png){: width="532" height="228" loading="lazy"}
 
 And now we can speak to our bot with everything running in our machine.
 
-![telegram bot](/assets/img/telegram-bot.png)
+![Telegram chat where the bot replies "Yo" to the /modern command](/assets/img/telegram-bot.png){: width="756" height="990" loading="lazy"}
 
 ## Deploying to AWS
 
@@ -150,7 +150,7 @@ One of the perks of Serverless CLI is that now with just one command we can go f
 
 `serverless deploy`
 
-![serverless deploy](/assets/img/serverless-deploy.png)
+![Terminal output of serverless deploy, ending with the public endpoint of the find function](/assets/img/serverless-deploy.webp){: width="1292" height="1208" loading="lazy"}
 
 That is everything that we need to execute to have our code in AWS. Now we could change the Ngrok URL for this one and everything should work without problems.
 
