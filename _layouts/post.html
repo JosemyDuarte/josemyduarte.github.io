@@ -64,24 +64,22 @@ layout: base
         {% include social-share.html %}
       {% endif %}
 
-      <ul class="pagination blog-pager">
-        {% if page.previous.url %}
-        <li class="page-item previous">
-          <a class="page-link" href="{{ page.previous.url | relative_url }}" data-toggle="tooltip" data-placement="top" title="{{page.previous.title | strip_html | xml_escape}}">
-            <i class="fas fa-arrow-left" alt="Previous Post"></i>
-            <span class="d-none d-sm-inline-block">Previous Post</span>
-          </a>
-        </li>
+      {% if page.previous or page.next %}
+      <nav class="post-nav" aria-label="More posts">
+        {% if page.previous %}
+        <a href="{{ page.previous.url | relative_url }}" rel="prev">
+          <span class="post-nav-label">Previous</span>
+          <span{% if page.previous.language %} lang="{{ page.previous.language }}"{% elsif page.language %} lang="en"{% endif %}>{{ page.previous.title | strip_html }}</span>
+        </a>
         {% endif %}
-        {% if page.next.url %}
-        <li class="page-item next">
-          <a class="page-link" href="{{ page.next.url | relative_url }}" data-toggle="tooltip" data-placement="top" title="{{page.next.title | strip_html | xml_escape}}">
-            <span class="d-none d-sm-inline-block">Next Post</span>
-            <i class="fas fa-arrow-right" alt="Next Post"></i>
-          </a>
-        </li>
+        {% if page.next %}
+        <a class="post-nav-next" href="{{ page.next.url | relative_url }}" rel="next">
+          <span class="post-nav-label">Next</span>
+          <span{% if page.next.language %} lang="{{ page.next.language }}"{% elsif page.language %} lang="en"{% endif %}>{{ page.next.title | strip_html }}</span>
+        </a>
         {% endif %}
-      </ul>
+      </nav>
+      {% endif %}
       {% include comments.html %}
     </div>
   </div>
