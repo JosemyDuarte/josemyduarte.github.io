@@ -18,6 +18,9 @@ description: "Practical articles on Go, AWS, DevOps, testing, AI, and building r
 # Your name to show in the footer
 author: Josemy Duarte
 
+# Page about the author, used in the article metadata and structured data
+author-url: "/aboutme/"
+
 # Canonical address of the site. Used to build absolute URLs for canonical tags,
 # Open Graph tags, the sitemap and the RSS feed.
 url: "https://blog.dute.dev"
