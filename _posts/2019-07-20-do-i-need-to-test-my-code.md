@@ -1,7 +1,7 @@
 ---
 layout: post
 published: true
-title: 'Do I Need to test my code?'
+title: 'Do I need to test my code?'
 subtitle: 'What should I test?'
 share-description: "Do you need 100% test coverage? My thoughts on how much testing is enough and which code to test. Too many bad tests can slow you down."
 date: '2019-07-20'

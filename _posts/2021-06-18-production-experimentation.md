@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Production Experimentation
-subtitle: Making data-driven decision matters
+subtitle: Making data-driven decisions matters
 share-description: "Many companies decide based on opinion instead of data. I explain how to run production experiments that are safe and easy to turn off."
 date: 2021-06-18
 image: /assets/img/laboratoy.png
