@@ -117,8 +117,8 @@
   {%- endif -%}
   {%- elsif page.thumbnail-img -%}
   {{ page.thumbnail-img }}
-  {%- elsif site.avatar -%}
-  {{ site.avatar }}
+  {%- elsif site.default-share-img -%}
+  {{ site.default-share-img }}
   {% endif %}
   {%- endcapture -%}
   {%- assign img=img | strip -%}
@@ -148,7 +148,7 @@
   <link rel="canonical" href="{{ page.url | absolute_url | strip_index }}">
   {% endif %}
 
-  {% if img != "" and img != site.avatar %}
+  {% if img != "" and img != site.default-share-img %}
   <meta name="twitter:card" content="summary_large_image">
   {% else %}
   <meta name="twitter:card" content="summary">
