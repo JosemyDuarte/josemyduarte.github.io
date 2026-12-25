@@ -7,7 +7,7 @@ share-description: "Do you need 100% test coverage? Thoughts on how much testing
 date: '2019-07-20'
 image: /assets/img/test.jpeg
 share-img: /assets/img/test.jpeg
-tags: [tests, notes]
+tags: [Testing]
 ---
 
 It is difficult to find any developer who does not agree with the title of this publication, even more, if asked in a job interview. Although, some developers took what Kent Beck once said ["I get paid for **code that works**, not for tests"](https://stackoverflow.com/questions/153234/how-deep-are-your-unit-tests/153565#153565) as a license to not create tests at all. I think we should take his words with special care. He did not mean that you should not develop tests because you are not paid for that, but that you must _concentrate_ on your production code.

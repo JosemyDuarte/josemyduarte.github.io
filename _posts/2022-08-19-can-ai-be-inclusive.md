@@ -7,9 +7,7 @@ date: 2022-08-19
 image: /assets/img/midjourney_logo.png
 share-img: /assets/img/midjourney_logo.png
 tags:
-  - ai
-  - midjourney
-  - image-generation
+  - AI
 published: true
 ---
 

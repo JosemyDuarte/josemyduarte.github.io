@@ -7,9 +7,8 @@ date: 2021-06-18
 image: /assets/img/laboratoy.png
 share-img: /assets/img/laboratoy.png
 tags:
-  - Thoughts
-  - experiments
-  - engineering
+  - Testing
+  - DevOps
 published: true
 ---
 

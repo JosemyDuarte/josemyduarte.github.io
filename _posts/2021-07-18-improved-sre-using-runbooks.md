@@ -7,9 +7,7 @@ date: 2021-07-18
 image: /assets/img/template-1-.png
 share-img: /assets/img/template-1-.png
 tags:
-  - tips
-  - sre
-  - production
+  - DevOps
 published: true
 ---
 There are systems that can't afford downtime and Site Reliability Engineering (SRE) is that set of practices and techniques that contribute to build and maintain reliable systems. Runbooks can be one of those practices that allow you to keep your systems reliable. But why are they necessary? Let me get into that. 

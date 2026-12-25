@@ -7,8 +7,7 @@ date: '2017-06-27'
 subtitle: Un buen diseño evoluciona sin dolor
 share-description: "Señales de un mal diseño de software, por qué la rigidez hace costoso cada cambio y qué tener en cuenta para que tu código evolucione sin dolor."
 tags:
-  - tips
-  - conference
+  - Software design
 bigimg: /assets/img/sourceCode.jpg
 share-img: /assets/img/sourceCode.jpg
 ---

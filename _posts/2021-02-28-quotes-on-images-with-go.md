@@ -7,7 +7,7 @@ share-description: "How to write text on an image in Go with the gg library, exp
 date: '2021-02-28'
 image: /assets/img/devs-quotes-logo-black.png
 share-img: /assets/img/devs-quotes-logo-black.png
-tags: [golang, heroku, gcp]
+tags: [Go, Cloud]
 ---
 
 Since the beginning of my career, I have been focused on Java as my main programming language, but recently I switched to a company that uses Golang, and to help me to learn more about the language I decided to build something. 

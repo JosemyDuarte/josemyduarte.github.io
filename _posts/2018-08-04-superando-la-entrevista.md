@@ -8,7 +8,7 @@ share-description: "Consejos para superar una entrevista de trabajo como program
 date: '2018-08-04'
 image: /assets/img/linkedin.png
 share-img: /assets/img/interview-in-progress.jpg
-tags: [interview, tips]
+tags: [Career]
 ---
 
 Es completamente normal ponerse nervioso ante una entrevista de trabajo, el no saber qué preguntas esperar o cómo prepararse no ayudan en absoluto a sentirse calmado. Sin embargo, es importante dominar este aspecto de la vida laboral, ya que solo hay una oportunidad para dejar una buena **primera impresión**.

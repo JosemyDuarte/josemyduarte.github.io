@@ -7,7 +7,7 @@ share-description: "Create a Twitter bot in Go that replies to mentions using th
 date: '2021-03-12'
 image: /assets/img/twitter-logo.png
 share-img: /assets/img/twitter-logo.png
-tags: [golang, heroku, twitter, bot]
+tags: [Go, Cloud]
 ---
 
 I keep experimenting with go and bots, so this week I decided to create a Twitter bot. It's not the typical bot that just publishes things or does some scraping, this one will react to mentions; each time someone mentions the bot, it will reply with a "hello". This is possible through the [Account Activity API](https://developer.twitter.com/en/docs/twitter-api/enterprise/account-activity-api/overview) of Twitter, which will call our service for every new event related to our bot.

@@ -4,7 +4,7 @@ language: es
 title: First post!
 image: /assets/img/hello_world.jpeg
 tags:
-  - random
+  - Career
 published: true
 date: '2017-06-25'
 subtitle: Yohooo!

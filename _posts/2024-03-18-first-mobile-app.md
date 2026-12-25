@@ -7,8 +7,7 @@ date: 2024-03-18
 image: /assets/img/flutter-logo.jpg
 share-img: /assets/img/flutter-logo.jpg
 tags:
-  - flutter
-  - learning
+  - Mobile
 published: true
 ---
 

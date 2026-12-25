@@ -7,8 +7,7 @@ date: 2025-12-08
 image: /assets/img/ergonomics-post.png
 share-img: /assets/img/ergonomics-post.png
 tags:
-  - productivity
-  - ergonomic
+  - Productivity
 published: true
 ---
 _Disclaimer: First attempt to write AI assisted._

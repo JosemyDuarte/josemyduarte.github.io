@@ -7,7 +7,7 @@ share-description: "What a software architect should do, based on Sam Newman's B
 date: '2019-07-05'
 image: /assets/img/building-microservices-book-cover.png
 share-img: /assets/img/building-microservices-book-cover.png
-tags: [books, notes]
+tags: [Software design, Career]
 ---
 
 ## A Software Architect is like a Town Planner..

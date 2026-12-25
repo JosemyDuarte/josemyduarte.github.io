@@ -31,7 +31,8 @@ url: "https://blog.dute.dev"
 
 navbar-links:
   Home: "https://blog.dute.dev/"
-  About Me: "aboutme"
+  Topics: "tags"
+  About: "aboutme"
 
 ################
 # --- Logo --- #

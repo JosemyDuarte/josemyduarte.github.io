@@ -7,8 +7,8 @@ date: 2026-07-16
 image: /assets/img/claude-logo.png
 share-img: /assets/img/claude-logo.png
 tags:
-  - LLMs
-  - coding
+  - AI
+  - Productivity
 published: true
 ---
 
