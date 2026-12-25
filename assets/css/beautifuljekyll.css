@@ -600,6 +600,82 @@ footer .footer-custom-content {
   font-weight: 800;
 }
 
+/* --- Home page: every post, by year --- */
+
+.home-intro {
+  margin: 5.5rem 0 2.5rem;
+}
+.home-intro h1 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  line-height: 1.25;
+  margin: 0 0 0.75rem;
+}
+.home-intro p {
+  margin: 0;
+  max-width: 38rem;
+}
+.post-year {
+  padding: 1rem 0;
+  border-top: 1px solid #DDE3E6;
+}
+.post-year h2 {
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.5rem;
+  margin: 0.5rem 0;
+  color: #5B6870;
+}
+.post-year ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.post-year li {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+}
+.post-year a {
+  flex: 1;
+  padding: 0.5rem 0;
+  font-family: var(--header-font);
+  line-height: 1.4;
+  color: var(--text-col);
+}
+.post-year a:hover,
+.post-year a:focus {
+  text-decoration: none;
+  color: var(--hover-col);
+}
+.post-year-title {
+  display: block;
+  font-weight: 600;
+}
+.post-year a:hover .post-year-title,
+.post-year a:focus .post-year-title {
+  text-decoration: underline;
+}
+.post-year-subtitle {
+  display: block;
+  font-size: 0.9375rem;
+  color: #5B6870;
+}
+.post-year time {
+  flex: none;
+  font-family: var(--header-font);
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+  color: #5B6870;
+}
+@media (min-width: 768px) {
+  .post-year {
+    display: grid;
+    grid-template-columns: 6rem 1fr;
+  }
+}
+
 /* --- Tags --- */
 
 .blog-tags {
