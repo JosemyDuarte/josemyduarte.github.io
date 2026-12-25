@@ -14,7 +14,7 @@ published: true
 
       <header class="home-intro">
         <h1>{{ page.subtitle }}</h1>
-        <p>I'm Josemy Duarte, a software engineer. I write about what I learn building software, in English and, in some older posts, Spanish. <a href="{{ '/aboutme/' | relative_url }}">More about me</a></p>
+        <p>I'm Josemy Duarte, a software engineer. I write about what I learn building software. <a href="{{ '/aboutme/' | relative_url }}">More about me</a></p>
       </header>
 
       {% assign years = site.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
