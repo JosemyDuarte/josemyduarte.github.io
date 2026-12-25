@@ -4,7 +4,7 @@ language: es
 published: true
 title: 'Superando la entrevista'
 subtitle: La primera impresión importa
-share-description: "Consejos para superar una entrevista de trabajo como programador: investiga la empresa, haz buenas preguntas y aprende a lidiar con el rechazo."
+share-description: "Consejos para una entrevista de trabajo como programador. Investiga la empresa y prepara buenas preguntas. También hablo de cómo llevar un rechazo."
 date: '2018-08-04'
 image: /assets/img/linkedin.png
 share-img: /assets/img/interview-in-progress.jpg

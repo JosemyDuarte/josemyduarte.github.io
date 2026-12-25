@@ -3,7 +3,7 @@ layout: post
 published: true
 title: 'Responsabilities of a Software Architect'
 subtitle: 'Highlights and notes from the book Building Microservices'
-share-description: "What a software architect should do, based on Sam Newman's Building Microservices: set principles, practices and standards that guide every team."
+share-description: "My notes on the architect's role from Sam Newman's Building Microservices. An architect sets the principles and practices that guide every team."
 date: '2019-07-05'
 image: /assets/img/building-microservices-book-cover.png
 share-img: /assets/img/building-microservices-book-cover.png

@@ -3,7 +3,7 @@ layout: post
 published: true
 title: 'First steps with Serverless Framework'
 subtitle: 'Building a simple Telegram Bot'
-share-description: "Build a simple Telegram bot with the Serverless Framework: a beginner's guide to setting it up, testing it locally with ngrok and deploying it."
+share-description: "Build a simple Telegram bot with the Serverless Framework. This beginner's guide covers the setup, local testing with ngrok and the deployment."
 date: '2019-12-29'
 image: /assets/img/botfather.png
 share-img: /assets/img/botfather.png

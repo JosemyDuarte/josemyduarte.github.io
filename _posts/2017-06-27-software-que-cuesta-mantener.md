@@ -5,7 +5,7 @@ published: true
 title: Software que cuesta mantener
 date: '2017-06-27'
 subtitle: Un buen diseño evoluciona sin dolor
-share-description: "Señales de un mal diseño de software, por qué la rigidez hace costoso cada cambio y qué tener en cuenta para que tu código evolucione sin dolor."
+share-description: "Cómo reconocer un mal diseño de software. Explico por qué la rigidez hace costoso cada cambio y cómo escribir código que pueda evolucionar."
 tags:
   - tips
   - conference

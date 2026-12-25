@@ -4,7 +4,7 @@ language: es
 published: true
 title: 'Programadores: ¿Crear o Mantener?'
 subtitle: Makers vs Menders
-share-description: "Makers o menders: diferencias entre los programadores que disfrutan creando proyectos desde cero y los que prefieren mejorar y mantener lo existente."
+share-description: "Los makers disfrutan creando proyectos desde cero. Los menders prefieren mejorar lo que ya existe. Comparo estos dos tipos de programadores."
 date: '2017-10-15'
 tags:
   - tips

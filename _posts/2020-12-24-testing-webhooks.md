@@ -3,7 +3,7 @@ layout: post
 published: true
 title: 'Automating webhook tests'
 subtitle: 'Testcontainers + Ngrok + Docker'
-share-description: "How to automate tests that wait for a webhook, using Testcontainers to manage Docker containers and ngrok to expose your machine to the Internet."
+share-description: "How to automate tests that wait for a webhook. Testcontainers manages the Docker containers and ngrok exposes your machine to the Internet."
 date: '2020-12-24'
 image: /assets/img/testcontainer-logo.png
 share-img: /assets/img/testcontainer-logo.png
@@ -11,7 +11,7 @@ tags: [java, test, automation, docker]
 ---
 Has it happened to you that you are coding a test that requires you to wait for a webhook notification? It is a problem because normally the third-party service is outside your network and your machine will not hear their notification unless you provide them with your public IP, and sometimes the public IP is not a feasible option.
 
-![Diagram: a test on localhost calls a third party, which replies later to a public URL the test cannot see](/assets/img/how-to-test-webhook.png){: width="741" height="361"}
+![Diagram of a test on localhost that calls a third party. The reply goes to a public URL that the test cannot see](/assets/img/how-to-test-webhook.png){: width="741" height="361"}
 
 The automated tests that I have seen for these scenarios aren't too pretty. So maybe there is a better/prettier way to do this, but I wanted to share my approach in case anyone finds it useful.
 
@@ -35,6 +35,6 @@ And a small web service that will be listening for any request made to the Ngrok
 
 Putting all the pieces together this is more or less what I build to be able to automate a webhook test.
 
-![Diagram: the third party replies to an ngrok URL, which forwards the request to the test on localhost](/assets/img/ngrok-with-testcontainers.png){: width="751" height="356" loading="lazy"}
+![Diagram of a third party that replies to an ngrok URL. Ngrok forwards the request to the test on localhost](/assets/img/ngrok-with-testcontainers.png){: width="751" height="356" loading="lazy"}
 
 To illustrate what I did I made a dummy project that you can find [here](https://github.com/JosemyDuarte/testcontainer_webhook_poc).
