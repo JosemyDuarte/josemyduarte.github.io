@@ -4,7 +4,7 @@ published: true
 title: 'My path to AWS Solutions Architect - Associate certification'
 share-title: "AWS Solutions Architect Associate: How I Passed"
 subtitle: 'Passing AWS SAA-C02 - January 2021'
-share-description: "How I prepared for and passed the AWS Solutions Architect Associate exam (SAA-C02): the courses, free videos and practice exams that helped me."
+share-description: "How I prepared for and passed the AWS Solutions Architect Associate exam (SAA-C02): the course, free video and practice exams that helped me."
 date: '2021-01-17'
 image: /assets/img/aws-certification-logo.png
 share-img: /assets/img/aws-certification-logo.png

@@ -5,7 +5,7 @@
   <meta http-equiv="Expires" content="600" />
 
   {% capture pagetitle %}
-    {%- if page.share-title -%}
+    {%- if page.share-title and page.share-title != '' -%}
       {{ page.share-title | strip_html | xml_escape }}
     {%- elsif page.title -%}
       {{ page.title | strip_html | xml_escape  }}
@@ -25,7 +25,7 @@
   {% endcapture %}
 
   {% capture description %}
-    {%- if page.share-description -%}
+    {%- if page.share-description and page.share-description != '' -%}
       {{ page.share-description | strip_html | xml_escape }}
     {%- elsif page.subtitle -%}
       {{ page.subtitle | strip_html | xml_escape }}
