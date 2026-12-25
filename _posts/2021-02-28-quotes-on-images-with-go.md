@@ -107,6 +107,6 @@ It prints the content of `request.Text` on our canvas in the middle of the image
 
 The result will look like this:
 
-![PrinterExample](/assets/img/accurate_measurement.jpeg)
+![Generated image with the quote "One accurate measurement is worth a thousand expert opinions" and the DevsQuotes logo](/assets/img/accurate_measurement.jpeg){: width="1080" height="1080" loading="lazy"}
 
 For more context on how all this works and even try it by yourself if you want visit [the DevsQuotesPrinter repository](https://github.com/JosemyDuarte/DevsQuotesPrinter). It has instructions for you to be able to deploy it on GCP, Heroku or to try it locally, so feel free to play with it.

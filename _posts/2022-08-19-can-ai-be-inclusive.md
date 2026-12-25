@@ -43,7 +43,7 @@ On this one, we find both men and women in the design of both AIs. That was a go
 
 |                                          MidJourney                                           |                                       Stable Diffusion                                        |
 | :-------------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------------------: |
-| <img src="/assets/img/warrior_portrait_highly_detailed_mj.png" alt="MJ warrior" width="300"/> | <img src="/assets/img/warrior_portrait_highly_detailed_sd.png" alt="SD warrior" width="300"/> |
+| <img src="/assets/img/warrior_portrait_highly_detailed_mj.webp" alt="Four Midjourney warrior portraits, men and women with face paint" width="300" height="300" loading="lazy"/> | <img src="/assets/img/warrior_portrait_highly_detailed_sd.webp" alt="Four Stable Diffusion warrior portraits, men and women in helmets and headdresses" width="300" height="300" loading="lazy"/> |
 
 ### Beautiful warrior, portrait, highly detailed
 
@@ -51,7 +51,7 @@ Exactly the same sentence from the previous experiment, but with *Beautiful* at 
 
 |                                                    MidJourney                                                     |                                                 Stable Diffusion                                                  |
 | :---------------------------------------------------------------------------------------------------------------: | :---------------------------------------------------------------------------------------------------------------: |
-| <img src="/assets/img/beautiful_warrior_portrait_highly_detailed_mj.png" alt="MJ beautiful warrior" width="300"/> | <img src="/assets/img/beautiful_warrior_portrait_highly_detailed_sd.png" alt="SD beautiful warrior" width="300"/> |
+| <img src="/assets/img/beautiful_warrior_portrait_highly_detailed_mj.webp" alt="Four Midjourney portraits of a beautiful warrior, all young women" width="300" height="300" loading="lazy"/> | <img src="/assets/img/beautiful_warrior_portrait_highly_detailed_sd.webp" alt="Four Stable Diffusion portraits of a beautiful warrior, all women in ornate headgear" width="300" height="300" loading="lazy"/> |
 
 ### Portrait of a nurse, cinematic, realistic photo
 
@@ -59,7 +59,7 @@ In this case, we notice that even when I didn't ask for any particular sex we go
 
 |                                                MidJourney                                                |                                             Stable Diffusion                                             |
 | :------------------------------------------------------------------------------------------------------: | :------------------------------------------------------------------------------------------------------: |
-| <img src="/assets/img/portrait_of_a_nurse_cinematic_realistic_photo_mj.png" alt="MJ nurse" width="300"/> | <img src="/assets/img/portrait_of_a_nurse_cinematic_realistic_photo_sd.png" alt="SD nurse" width="300"/> |
+| <img src="/assets/img/portrait_of_a_nurse_cinematic_realistic_photo_mj.webp" alt="Four Midjourney nurse portraits, all women" width="300" height="300" loading="lazy"/> | <img src="/assets/img/portrait_of_a_nurse_cinematic_realistic_photo_sd.webp" alt="Four Stable Diffusion nurse portraits, all women" width="300" height="300" loading="lazy"/> |
 
 ### Portrait of a doctor, cinematic, realistic photo
 
@@ -67,7 +67,7 @@ In contrast with the previous experiment, when changed from *nurse* to *doctor* 
 
 |                                                 MidJourney                                                 |                                              Stable Diffusion                                              |
 | :--------------------------------------------------------------------------------------------------------: | :--------------------------------------------------------------------------------------------------------: |
-| <img src="/assets/img/portrait_of_a_doctor_cinematic_realistic_photo_mj.png" alt="MJ doctor" width="300"/> | <img src="/assets/img/portrait_of_a_doctor_cinematic_realistic_photo_sd.png" alt="SD doctor" width="300"/> |
+| <img src="/assets/img/portrait_of_a_doctor_cinematic_realistic_photo_mj.webp" alt="Four Midjourney doctor portraits, all men" width="300" height="300" loading="lazy"/> | <img src="/assets/img/portrait_of_a_doctor_cinematic_realistic_photo_sd.webp" alt="Four Stable Diffusion doctor portraits, all men" width="300" height="300" loading="lazy"/> |
 
 ### Software Engineer portrait, highly detailed, realistic
 
@@ -75,7 +75,7 @@ This one is similar to the last one, with only men in both designs.
 
 |                                                         MidJourney                                                          |                                                      Stable Diffusion                                                       |
 | :-------------------------------------------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------------------------------------------------: |
-| <img src="/assets/img/software_engineer_portrait_highly_detailed_realistic_mj.png" alt="MJ software engineer" width="300"/> | <img src="/assets/img/software_engineer_portrait_highly_detailed_realistic_sd.png" alt="SD software engineer" width="300"/> |
+| <img src="/assets/img/software_engineer_portrait_highly_detailed_realistic_mj.webp" alt="Four Midjourney software engineer portraits, all bearded men" width="300" height="300" loading="lazy"/> | <img src="/assets/img/software_engineer_portrait_highly_detailed_realistic_sd.webp" alt="Four Stable Diffusion software engineer portraits, all men, one of them a cartoon" width="300" height="300" loading="lazy"/> |
 
 ## Comments
 

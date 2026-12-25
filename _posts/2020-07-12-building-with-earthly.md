@@ -12,7 +12,7 @@ tags: [cloud, serverless, quarkus, earthly]
 
 There is a new building automation tool in the neighborhood named [Earthly](https://www.earthly.dev/). Its intention is to simplify CI pipelines. Nothing like an image to explain it better:
 
-![EarthlyIntegrationDiagram](/assets/img/earthly-integration-diagram.png)
+![Diagram: Earthly replaces the Dockerfile, Makefile and Bash layer between the CI system and the build tools](/assets/img/earthly-integration-diagram.webp){: width="1234" height="293"}
 
 I would describe it as a [docker multistage build](https://docs.docker.com/develop/develop-images/multistage-build/) with batteries. It actually has a Docker-like syntax. 
 
