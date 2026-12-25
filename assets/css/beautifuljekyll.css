@@ -1058,8 +1058,8 @@ pre {
   border-radius: 0.25rem;
 }
 #nav-search-input:focus {
-  border-color: #1667E3;
-  outline: 1px solid #1667E3;
+  outline: 2px solid #1667E3;
+  outline-offset: 2px;
 }
 #nav-search-input::placeholder {
   color: #5B6870;

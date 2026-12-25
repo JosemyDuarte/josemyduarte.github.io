@@ -8,6 +8,7 @@
   const message = document.getElementById("search-message");
   const status = document.getElementById("search-status");
   let corpus = null;
+  let loaded = false;
   let statusTimer = null;
 
   // Lower case without accents, so "disenar" finds "diseñar". Keeps the length of the text the
@@ -49,6 +50,7 @@
         }
         return response.json();
       }).then(function(posts) {
+        loaded = true;
         return posts.map(function(post) {
           post.text = post.text.normalize("NFC");
           post.fields = [[post.title, 8], [post.tags, 5], [post.subtitle, 3], [post.url, 2], [post.text, 1]].map(function(field) {
@@ -141,6 +143,11 @@
       announce("");
       return;
     }
+    if (!loaded) {
+      list.replaceChildren();
+      message.hidden = false;
+      message.textContent = "Searching…";
+    }
     load().then(function(posts) {
       if (input.value !== query) {
         return;
@@ -162,6 +169,9 @@
       }
       announce(results.length === 0 ? "No results found" : results.length + (results.length === 1 ? " result" : " results"));
     }).catch(function() {
+      if (input.value !== query) {
+        return;
+      }
       list.replaceChildren();
       message.hidden = false;
       message.textContent = "Search couldn't load. Check your connection and try again.";
