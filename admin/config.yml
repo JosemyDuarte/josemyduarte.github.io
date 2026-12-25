@@ -17,7 +17,7 @@ collections:
       - {label: "Search Description", name: "share-description", widget: "text", required: false, hint: "Shown in search results and social cards. Aim for 120-155 characters. The subtitle is used if empty."}
       - {label: "Search Title", name: "share-title", widget: "string", required: false, hint: "Only if the title is longer than about 50 characters. Replaces it in search results and social cards."}
       - {label: "Publish Date", name: "date", widget: "datetime", date_format: 'YYYY-MM-DD', time_format: false, format: 'YYYY-MM-DD'}
-      - {label: "Featured Image", name: "image", widget: "image"}
+      - {label: "Featured Image", name: "image", widget: "image", required: false, hint: "Not shown on the site at the moment. Social cards use the Share Image."}
       - {label: "Share Image", name: "share-img", widget: "image"}
       - {label: "Last Updated", name: "last-updated", widget: "datetime", date_format: 'YYYY-MM-DD', time_format: false, format: 'YYYY-MM-DD', required: false, default: "", hint: "Set when revising a published post."}
       - {label: "Tags", name: "tags", widget: "list"}

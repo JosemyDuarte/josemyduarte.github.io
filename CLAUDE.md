@@ -46,7 +46,7 @@ bundle exec appraisal jekyll-4 jekyll build --future   # one Jekyll version only
 
 **Home page.** `index.html` renders the paginated post list itself. `_layouts/home.html` is the theme's version and no page uses it, so editing it changes nothing on the site.
 
-**Posts.** `_posts/YYYY-MM-DD-slug.md`, in English or Spanish. The permalink is `/:year-:month-:day-:title/`, so renaming a file breaks its published URL. Front matter follows recent posts: `title`, `subtitle`, `date`, `image`, `share-img`, `tags`, `published`. `image` is the thumbnail on the home page; social cards read `share-img` and ignore `image`.
+**Posts.** `_posts/YYYY-MM-DD-slug.md`, in English or Spanish. The permalink is `/:year-:month-:day-:title/`, so renaming a file breaks its published URL. Front matter follows recent posts: `title`, `subtitle`, `date`, `image`, `share-img`, `tags`, `published`. The home page lists only title, subtitle and date, so `image` is not shown anywhere; social cards read `share-img`.
 
 **Search snippets.** `_includes/head.html` builds the meta description from `share-description`, falling back to `subtitle` and then to the raw page source, which exposes Liquid on template pages. Give every post and page a `share-description` of 120-155 characters. `share-title` replaces a long `title` in the `<title>` tag and social cards only; `title-suffix` in `_config.yml` is appended to it.
 
