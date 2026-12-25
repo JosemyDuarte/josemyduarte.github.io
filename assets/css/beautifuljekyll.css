@@ -239,11 +239,6 @@ img {
 }
 
 @media (min-width: 1200px) {
-  .navbar-custom {
-    padding-top: 1.25rem;
-    padding-bottom: 1.25rem;
-  }
-
   .navbar-custom .navbar-brand-logo {
     padding-top: 0;
     padding-bottom: 0;
@@ -755,10 +750,10 @@ nav.top-nav-short-permanent ~ header > .intro-header.big-img {
 }
 @media (min-width: 1200px) {
   .intro-header {
-    margin-top: 8.125rem;
+    margin-top: 6rem;
   }
   .intro-header.big-img {
-    margin-top: 5.6875rem; /* Full navbar is small navbar + 20px padding on each side when expanded */
+    margin-top: 3.1875rem; /* Same as the small navbar, which doesn't grow on wide screens */
   }
   .intro-header.big-img .page-heading,
   .intro-header.big-img .post-heading {
