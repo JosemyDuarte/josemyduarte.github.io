@@ -42,7 +42,7 @@ bundle exec appraisal jekyll-4 jekyll build --future   # one Jekyll version only
 
 **Home page.** `index.html` renders the paginated post list itself. `_layouts/home.html` is the theme's version and no page uses it, so editing it changes nothing on the site.
 
-**Posts.** `_posts/YYYY-MM-DD-slug.md`, in English or Spanish. The permalink is `/:year-:month-:day-:title/`, so renaming a file breaks its published URL. Front matter follows recent posts: `title`, `subtitle`, `date`, `image`, `share-img`, `tags`, `published`. `image` is the thumbnail on the home page; social cards read `share-img` and ignore `image`.
+**Posts.** `_posts/YYYY-MM-DD-slug.md`, in English or Spanish. The permalink is `/:year-:month-:day-:title/`, so renaming a file breaks its published URL. Front matter follows recent posts: `title`, `subtitle`, `date`, `image`, `share-img`, `tags`, `published`. The home page lists only title, subtitle and date, so `image` is not shown anywhere; social cards read `share-img`.
 
 **CMS.** `admin/` is a Netlify CMS editor that commits to `release`. The fields in `admin/config.yml` mirror post front matter, so change both together. `admin/` is kept out of the sitemap.
 
