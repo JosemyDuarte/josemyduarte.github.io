@@ -1046,6 +1046,9 @@ pre {
   font-size: 2rem;
   line-height: 2rem;
   font-weight: bold;
+  padding: 0;
+  background: none;
+  border: 0;
 }
 #nav-search-exit:hover {
   color: #000;
@@ -1109,18 +1112,14 @@ pre {
   text-decoration: underline;
 }
 
-#nav-search-icon {
-  display: inline-block;
+#nav-search-button {
+  margin-left: auto;
+  margin-right: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  background: none;
+  border: 0;
+  color: var(--navbar-text-col);
 }
-#nav-search-text {
-  display: none;
-}
-
-@media (max-width: 1199px) {
-  #nav-search-icon {
-    display: none;
-  }
-  #nav-search-text {
-    display: inline-block;
-  }
+#nav-search-button:hover {
+  color: var(--hover-col);
 }

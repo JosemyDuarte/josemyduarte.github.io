@@ -117,21 +117,48 @@ let BeautifulJekyllJS = {
       return;
     }
 
-    $("#nav-search-link").click(function(e) {
+    const overlay = $("#beautifuljekyll-search-overlay");
+    let opener = null;
+
+    const closeSearch = function() {
+      if (!overlay.is(":visible")) {
+        return;
+      }
+      overlay.hide();
+      $("body").removeClass("overflow-hidden");
+      if (opener) {
+        opener.focus();
+      }
+    };
+
+    $(".nav-search-open").click(function(e) {
       e.preventDefault();
-      $("#beautifuljekyll-search-overlay").show();
+      opener = this;
+      overlay.show();
       $("#nav-search-input").focus().select();
       $("body").addClass("overflow-hidden");
     });
-    $("#nav-search-exit").click(function(e) {
-      e.preventDefault();
-      $("#beautifuljekyll-search-overlay").hide();
-      $("body").removeClass("overflow-hidden");
-    });
+    $("#nav-search-exit").click(closeSearch);
     $(document).on('keyup', function(e) {
       if (e.key == "Escape") {
-        $("#beautifuljekyll-search-overlay").hide();
-        $("body").removeClass("overflow-hidden");
+        closeSearch();
+      }
+    });
+
+    // Keep keyboard focus inside the overlay while it is open
+    overlay.on('keydown', function(e) {
+      if (e.key != "Tab") {
+        return;
+      }
+      const focusable = overlay.find("button, input, a[href]");
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+      if (e.shiftKey && document.activeElement === first) {
+        e.preventDefault();
+        last.focus();
+      } else if (!e.shiftKey && document.activeElement === last) {
+        e.preventDefault();
+        first.focus();
       }
     });
   }
