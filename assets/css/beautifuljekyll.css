@@ -222,6 +222,17 @@ img {
   color: var(--navbar-text-col);
 }
 
+.navbar-logo {
+  margin-right: 0.5rem;
+  vertical-align: -0.4375rem;
+}
+/* No room for it next to the name and buttons on very small phones, where it would wrap the navbar */
+@media (max-width: 359px) {
+  .navbar-logo {
+    display: none;
+  }
+}
+
 .navbar-toggler {
   font-size: 1rem;
   margin: 0.5rem 0;
