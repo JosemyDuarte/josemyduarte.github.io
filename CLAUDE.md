@@ -40,7 +40,7 @@ bundle exec appraisal jekyll-4 jekyll build --future   # one Jekyll version only
 
 **Images.** Images inside posts are WebP: lossless at full size for screenshots and diagrams; quality 95 for photos, at most three times their display size (the post column is up to 770px wide). Keep the embedded colour profile when converting, or browsers show different colours. Set `width` and `height` to the file's real size and add `loading="lazy"`, except on an image near the top: `![alt](url){: width="850" height="1349" loading="lazy"}`. Keep `share-img` files as PNG or JPEG, because not every social network reads WebP.
 
-**Languages.** Pages are marked `lang="en"` unless their front matter sets `language`. Spanish posts need `language: es`; the home page and tag index use it to mark their entries too.
+**Languages.** Pages are marked `lang="en"` unless their front matter sets `language`. Spanish posts need `language: es`; the home page and the topics page use it to mark their entries too.
 
 **Defaults.** `_config.yml` `defaults` assigns `layout: post` (with share buttons and read time, comments off) to posts and `layout: page` to everything else.
 
