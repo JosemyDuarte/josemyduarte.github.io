@@ -62,6 +62,7 @@ logo: "/assets/img/logo.svg"
 # Select the social network links that you want to show in the footer.
 # You can change the order that they show up on the page by changing the order here.
 # Uncomment the links you want to show and add your information to each one.
+# Only rss, email, github, twitter, instagram, linkedin and telegram work here. Add others to _includes/footer-links.html first.
 social-network-links:
   rss: true
   email: "me@dute.dev"
