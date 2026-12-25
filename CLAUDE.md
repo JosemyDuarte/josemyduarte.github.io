@@ -42,6 +42,8 @@ bundle exec appraisal jekyll-4 jekyll build --future   # one Jekyll version only
 
 **Defaults.** `_config.yml` `defaults` assigns `layout: post` (with share buttons and read time, comments off) to posts and `layout: page` to everything else.
 
+**Structured data.** `_includes/structured-data.html` emits JSON-LD: `BlogPosting` on posts and `WebSite` on the home page. Set `last-updated` in the front matter when revising a post; it feeds `dateModified`, `article:modified_time` and the visible "Last updated" date.
+
 **Home page.** `index.html` renders the paginated post list itself. `_layouts/home.html` is the theme's version and no page uses it, so editing it changes nothing on the site.
 
 **Posts.** `_posts/YYYY-MM-DD-slug.md`, in English or Spanish. The permalink is `/:year-:month-:day-:title/`, so renaming a file breaks its published URL. Front matter follows recent posts: `title`, `subtitle`, `date`, `image`, `share-img`, `tags`, `published`. `image` is the thumbnail on the home page; social cards read `share-img` and ignore `image`.

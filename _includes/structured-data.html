@@ -1,0 +1,65 @@
+{%- comment -%}
+schema.org JSON-LD: BlogPosting on posts, WebSite on the home page. Both reference the site author as a Person.
+Values go through jsonify, so they must be the raw front matter and not the escaped captures from head.html.
+{%- endcomment -%}
+{%- assign home_url = '/' | absolute_url -%}
+{%- if page.id or page.url == '/' or page.url == '/index.html' -%}
+{%- assign sd_description = page.share-description | default: page.subtitle | strip_html | strip -%}
+{%- assign sd_language = page.language | default: site.language | default: 'en' -%}
+{%- assign sd_profiles = '' | split: '' -%}
+{%- for network in site.social-network-links -%}
+  {%- case network[0] -%}
+    {%- when 'github' -%}{%- assign sd_profile = 'https://github.com/' | append: network[1] -%}
+    {%- when 'linkedin' -%}{%- assign sd_profile = 'https://www.linkedin.com/in/' | append: network[1] -%}
+    {%- when 'twitter' -%}{%- assign sd_profile = 'https://twitter.com/' | append: network[1] -%}
+    {%- when 'instagram' -%}{%- assign sd_profile = 'https://www.instagram.com/' | append: network[1] -%}
+    {%- else -%}{%- continue -%}
+  {%- endcase -%}
+  {%- assign sd_profiles = sd_profiles | push: sd_profile -%}
+{%- endfor -%}
+{%- capture sd_person -%}
+{
+      "@type": "Person",
+      "@id": {{ home_url | append: '#author' | jsonify }},
+      "name": {{ site.author | jsonify }},
+      "url": {{ site.author-url | default: '/' | absolute_url | jsonify }},
+      "sameAs": {{ sd_profiles | jsonify }}
+    }
+{%- endcapture -%}
+<script type="application/ld+json">
+{%- if page.id %}
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": {{ page.title | strip_html | strip | jsonify }},
+    {%- if sd_description != '' %}
+    "description": {{ sd_description | jsonify }},
+    {%- endif %}
+    {%- if page.share-img and page.share-img != '' %}
+    "image": {{ page.share-img | absolute_url | jsonify }},
+    {%- endif %}
+    "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
+    "dateModified": {{ page.last-updated | default: page.date | date_to_xmlschema | jsonify }},
+    {%- if page.tags.size > 0 %}
+    "keywords": {{ page.tags | jsonify | replace: '</', '<\/' }},
+    {%- endif %}
+    "inLanguage": {{ sd_language | jsonify }},
+    "url": {{ page.url | absolute_url | jsonify }},
+    "mainEntityOfPage": {{ page.url | absolute_url | jsonify }},
+    "author": {% if page.author %}{ "@type": "Person", "name": {{ page.author | strip_html | jsonify }} }{% else %}{{ sd_person }}{% endif %}
+  }
+{%- else %}
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": {{ home_url | append: '#website' | jsonify }},
+    "name": {{ site.author | jsonify }},
+    "alternateName": {{ site.title | jsonify }},
+    "url": {{ home_url | jsonify }},
+    "description": {{ site.description | jsonify }},
+    "inLanguage": {{ sd_language | jsonify }},
+    "publisher": {{ sd_person }}
+  }
+{%- endif %}
+</script>
+{%- endif -%}

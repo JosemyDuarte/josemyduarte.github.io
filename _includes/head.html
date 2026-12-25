@@ -132,10 +132,14 @@
 
   {% if page.id %}
   <meta property="og:type" content="article">
-  {% if author != "" %}
-  <meta property="og:article:author" content="{{ author }}">
+  {% comment %} article:author must be a profile URL, so guest authors are only named in the JSON-LD {% endcomment %}
+  {% if site.author-url and page.author == nil %}
+  <meta property="article:author" content="{{ site.author-url | absolute_url }}">
   {% endif %}
-  <meta property="og:article:published_time" content="{{ page.date | date_to_xmlschema }}">
+  <meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}">
+  {% if page.last-updated and page.last-updated != '' %}
+  <meta property="article:modified_time" content="{{ page.last-updated | date_to_xmlschema }}">
+  {% endif %}
   <meta property="og:url" content="{{ page.url | absolute_url }}">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
   {% else %}
@@ -158,6 +162,8 @@
   {% if img != "" %}
   <meta name="twitter:image" content="{{ img | absolute_url }}">
   {% endif %}
+
+  {% include structured-data.html %}
 
   {% include matomo.html %}
 
