@@ -114,6 +114,9 @@ hr.small {
   outline: 2px solid #1667E3 !important;
   outline-offset: 2px;
 }
+.navbar-custom .nav-link:focus-visible {
+  outline-offset: -2px; /* the link touches the top of the window */
+}
 
 ::-moz-selection {
   color: var(--page-col);
@@ -234,9 +237,24 @@ img {
   vertical-align: -0.4375rem;
 }
 /* No room for it next to the name and buttons on very small phones, where it would wrap the navbar */
-@media (max-width: 359px) {
+@media (max-width: 22.4em) {
   .navbar-logo {
     display: none;
+  }
+}
+
+/* With enlarged text the links don't fit next to the name, so they go below it. The navbar stops being
+   fixed because the taller one would cover the page. The width is in em to follow the reader's font size. */
+@media (max-width: 19.9em) {
+  .navbar-custom {
+    position: static;
+    flex-wrap: wrap;
+  }
+  .navbar-custom .navbar-collapse {
+    flex-basis: auto;
+  }
+  .navbar-custom .navbar-nav {
+    flex-wrap: wrap;
   }
 }
 
