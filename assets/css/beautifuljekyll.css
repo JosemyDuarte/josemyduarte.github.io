@@ -1112,6 +1112,10 @@ pre {
   text-decoration: underline;
 }
 
+#nav-search-link {
+  background: none;
+  border: 0;
+}
 #nav-search-button {
   margin-left: auto;
   margin-right: 0.5rem;
