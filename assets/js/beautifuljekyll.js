@@ -29,6 +29,13 @@ let BeautifulJekyllJS = {
     BeautifulJekyllJS.initImgs();
 
     BeautifulJekyllJS.initSearch();
+
+    // Code that scrolls sideways has to be reachable with the keyboard
+    document.querySelectorAll("pre").forEach(function(pre) {
+      if (pre.scrollWidth > pre.clientWidth) {
+        pre.tabIndex = 0;
+      }
+    });
   },
 
   initNavbar : function() {

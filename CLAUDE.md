@@ -38,7 +38,9 @@ bundle exec appraisal jekyll-4 jekyll build --future   # one Jekyll version only
 
 **Rendering chain.** `_layouts/base.html` declares the site-wide CSS and JS in its own front matter (`common-css`, `common-ext-css`, `common-js`, `common-ext-js`), and `_includes/head.html` and `_includes/footer-scripts.html` emit them. Add global assets there, or through `site-css` / `site-js` in `_config.yml`. `post.html` and `page.html` build on `base.html`.
 
-**Images.** Images inside posts are WebP: lossless at full size for screenshots and diagrams; quality 95 for photos, at most three times their display size (the post column is up to 770px wide). Keep the embedded colour profile when converting, or browsers show different colours. Set `width` and `height` to the file's real size and add `loading="lazy"`, except on an image near the top: `![alt](url){: width="850" height="1349" loading="lazy"}`. Keep `share-img` files as PNG or JPEG, because not every social network reads WebP.
+**Images.** Images inside posts are WebP: lossless at full size for screenshots and diagrams; quality 95 for photos, at most three times their display size (the post column is up to 704px wide). Keep the embedded colour profile when converting, or browsers show different colours. Set `width` and `height` to the file's real size and add `loading="lazy"`, except on an image near the top: `![alt](url){: width="850" height="1349" loading="lazy"}`. Keep `share-img` files as PNG or JPEG, because not every social network reads WebP.
+
+**Colours.** Set in `_config.yml` and taken from the logo: ink `#263238`, link blue `#1667E3`, and a muted grey `#5B6870` (`--mid-col` in `beautifuljekyll.css`) for secondary text. All three pass 4.5:1 on white and on the code background `#F4F6F8`, so check any new colour against that.
 
 **Languages.** Pages are marked `lang="en"` unless their front matter sets `language`. Spanish posts need `language: es`; the home page and tag index use it to mark their entries too.
 
