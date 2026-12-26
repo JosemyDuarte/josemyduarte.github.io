@@ -1,18 +1,20 @@
 ---
 layout: page
 title: About me
-subtitle: A few words to describe me
-share-description: "Josemy Duarte is a software engineer interested in backend, cloud and DevOps. Read about his background, his interests and why he writes this blog."
+subtitle: Software engineer working on cloud systems and AdTech
+share-description: "Josemy Duarte is a software engineer with more than eight years of experience in cloud systems and AdTech. Read about his work and why he writes this blog."
 published: true
 ---
 
-My name is Josemy Duarte. I am a Software Engineer with a particular interest in technologies related to backend, cloud and devops. For more information about my professional career you can take a look at my [LinkedIn](https://www.linkedin.com/in/josemyduarte/) or write me an [email](mailto: duarte.josemy@gmail.com) if you have any question.
+I'm Josemy Duarte, a software engineer with more than eight years of experience. I help companies build cloud systems that scale without breaking the bank. I have been working on AdTech for many years, first at Unity and now at Microsoft, in advertising for its game studios.
+
+On this blog I write about what I learn building software.
+
+For my professional background, see my [LinkedIn](https://www.linkedin.com/in/josemyduarte/). If you have a question, [send me an email](mailto:{{ site.social-network-links.email }}).
 
 ## A little history...
 
 I grew up in a small town in Venezuela. Since I was little, computers always caught my attention and in the midst of so much interest, added to the curiosity of a teenager, I damaged a few... However, it was not until college that I learned about the *art of programming*. So since 2010 I have been programming for fun and for work.
-
-I am currently at [Unity](https://unity.com/) giving my best, together with a great team, to facilitate the success of game creators.
 
 ## What do I like?
 

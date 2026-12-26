@@ -1,6 +1,6 @@
 ---
 layout: post
-title: How to shutdown a Go application gracefully 
+title: How to shut down a Go application gracefully
 subtitle: An approach to manage the lifecycle of a Go application
 share-description: "How to shut down a Go application gracefully. Start its components in order, stop them in reverse and let the in-flight requests finish."
 date: 2023-04-24
