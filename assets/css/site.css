@@ -10,3 +10,38 @@ code,
 pre {
   font-family: var(--code-font);
 }
+
+/* Code blocks scroll sideways, and most browsers hide the scrollbar until then. A shadow marks each
+   edge that has more code behind it: the two covers scroll with the code and hide the shadow once
+   that end is reached. The shadows stop 1px short of the top and bottom, or a line of them shows
+   past the covers on blocks that don't start on a whole pixel. */
+:root {
+  --code-block-col: #F4F6F8;
+  --code-shadow-col: rgba(38, 50, 56, 0.28);
+}
+
+@media screen and (prefers-color-scheme: dark) {
+  :root {
+    --code-block-col: var(--surface-col);
+    --code-shadow-col: rgba(0, 0, 0, 0.6);
+  }
+}
+
+/* Printed code wraps, so it needs no shadows */
+@media screen {
+  .highlight > pre {
+    background:
+      linear-gradient(to right, var(--code-block-col) 30%, transparent) 0 0 / 40px 100% no-repeat local,
+      linear-gradient(to left, var(--code-block-col) 30%, transparent) 100% 0 / 40px 100% no-repeat local,
+      linear-gradient(to right, var(--code-shadow-col), transparent) 0 1px / 14px calc(100% - 2px) no-repeat scroll,
+      linear-gradient(to left, var(--code-shadow-col), transparent) 100% 1px / 14px calc(100% - 2px) no-repeat scroll,
+      var(--code-block-col);
+  }
+}
+
+/* High contrast modes replace the background colour but not the gradients */
+@media (forced-colors: active) {
+  .highlight > pre {
+    background-image: none;
+  }
+}

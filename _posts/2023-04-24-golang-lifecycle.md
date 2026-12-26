@@ -43,19 +43,23 @@ Let's see how this looks like in code. First, I defined a common interface for a
 
 ```go
 type Component interface {
-	// Name returns the identifier of the component (mainly for logging purposes)
+	// Name returns the identifier of the component
+	// (mainly for logging purposes)
 	Name() string
 
 	// Start is called in order to start the component.
-	// The initReady channel should be closed when the component's initialisation has finished. 
-	// Some starts are blocking so by closing the channel we signal the manager that it can move on to the next component.
+	// The initReady channel should be closed when the component's
+	// initialisation has finished.
+	// Some starts are blocking so by closing the channel we signal
+	// the manager that it can move on to the next component.
 	Start(initReady chan struct{}) error
 
 	// Shutdown is called to stop and cleanup the component.
 	// There is a limited time to do so which is controlled by the ctx.
 	Shutdown(ctx context.Context) error
 
-	// StartTimeout returns timeout within which the component is expected to be start
+	// StartTimeout returns timeout within which the component
+	// is expected to be start
 	StartTimeout() time.Duration
 }
 ```

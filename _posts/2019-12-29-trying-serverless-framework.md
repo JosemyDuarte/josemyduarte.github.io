@@ -27,7 +27,9 @@ Lets begin building our Telegram bot. For that we'll need:
 
 This is the tool that will help us with the development, test and future deployment of our serverless project. If you want to have it globally installed just run:
 
-`npm install -g serverless`
+```bash
+npm install -g serverless
+```
 
 ### Ngrok
 
@@ -42,23 +44,28 @@ Just talk to BotFather (find him in Telegram App) and follow a few simple steps 
 ## Putting it all together
 First, lets create a node project. For that just create a folder for the project and once inside run:
 
-`npm init`
+```bash
+npm init
+```
 
 Follow the steps and when it ask you for an *entry point* put `handler.js`.
 
 Now, let's install our dependencies. First, Serverless CLI:
 
-`npm install -D serverless serverless-offline`
+```bash
+npm install -D serverless serverless-offline
+```
 
 And now [Telegraf](https://telegraf.js.org/#/), a Telegram library that will help us interacting with our bot:
 
-`npm install --save telegraf`
+```bash
+npm install --save telegraf
+```
 
 At this point you should have a `package.json` with something like this at the end:
 
 ```json
 {
-...
   "devDependencies": {
     "serverless": "^1.60.4",
     "serverless-offline": "^5.12.1"
@@ -116,11 +123,15 @@ bot.launch();
 
 Lets run everything! First, lets put our telegram token in our environment, for that just run:
 
-`export TELEGRAM_TOKEN=<YOUR_TOKEN>`
+```bash
+export TELEGRAM_TOKEN=<YOUR_TOKEN>
+```
 
 To run our function locally we need to execute:
 
-`serverless offline`
+```bash
+serverless offline
+```
 
 That command will list all the functions deployed with the corresponding path. We'll have a server listening for our request in **localhost** over the port **3000** and with a route for the `find` function.
 
@@ -128,13 +139,17 @@ That command will list all the functions deployed with the corresponding path. W
 
 Now, lets expose this to the internet so our Telegram Bot can make calls to our function. For that we'll use Ngrok. Just execute:
 
-```ngrok http 3000```
+```bash
+ngrok http 3000
+```
 
 ![Terminal running ngrok, which forwards a public HTTPS URL to localhost port 3000](/assets/img/ngrok.webp){: width="1292" height="546" loading="lazy"}
 
 We will take the HTTPS url that it gives us (it's different for every execution) in this case [https://bbdfb6d3.ngrok.io](https://bbdfb6d3.ngrok.io) and our Telegram Bot Token and we will make a request to the following URL to set the Webhook URL for the Telegram bot:
 
-`https://api.telegram.org/bot[TELEGRAM_BOT_TOKEN]/setWebhook?url=[NGROK_URL]/find`
+```text
+https://api.telegram.org/bot[TELEGRAM_BOT_TOKEN]/setWebhook?url=[NGROK_URL]/find
+```
 
 It's important to use the HTTPS version of the URL, without encryption Telegram won't accept it. And if we get a screen like this, we know everything went well:
 
@@ -148,7 +163,9 @@ And now we can speak to our bot with everything running in our machine.
 
 One of the perks of Serverless CLI is that now with just one command we can go from having everything in our machine to deploying everything to our cloud provider. Our `serverless.yml` has as provider AWS, so for this example we will deploy it there, but it would be painless to change it to GCP or Azure.
 
-`serverless deploy`
+```bash
+serverless deploy
+```
 
 ![Terminal output of serverless deploy, ending with the public endpoint of the find function](/assets/img/serverless-deploy.webp){: width="1292" height="1208" loading="lazy"}
 

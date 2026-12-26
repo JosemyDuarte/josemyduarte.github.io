@@ -1257,6 +1257,22 @@ pre {
   font-size: 0.875rem;
 }
 #nav-search-link {
+  width: calc(1rem + 28px);
+  margin-right: -14px; /* the icon, not the wider button, lines up with the page margin */
+  padding-left: 0;
+  padding-right: 0;
   background: none;
   border: 0;
+}
+#nav-search-icon {
+  display: block;
+  width: 1rem;
+  height: 1rem;
+  margin: 0.125rem auto;
+}
+/* The wider button would stick out of very small phones, so it covers some of the space beside "About" */
+@media (max-width: 22.4em) {
+  #nav-search-link {
+    margin-left: -6px;
+  }
 }
