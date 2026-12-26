@@ -2,7 +2,7 @@
 layout: post
 title: Improved SRE using runbooks
 subtitle: Incident Management
-share-description: "What runbooks are, how they help SRE teams resolve incidents faster, and three ways to implement them: Markdown files, a wiki or Jupyter Notebooks."
+share-description: "What a runbook is and how it helps an SRE team resolve incidents faster. You can write yours in Markdown files, a wiki or Jupyter Notebooks."
 date: 2021-07-18
 image: /assets/img/template-1-.png
 share-img: /assets/img/template-1-.png

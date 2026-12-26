@@ -3,7 +3,7 @@ layout: post
 published: true
 title: 'Creating a Twitter Bot with Go'
 subtitle: 'Automatically say hi to mentions on Twitter'
-share-description: "Create a Twitter bot in Go that replies to mentions using the Account Activity API, with the webhook endpoints explained and code you can fork."
+share-description: "Create a Twitter bot in Go that replies to mentions with the Account Activity API. I explain the webhook endpoints and share code you can fork."
 date: '2021-03-12'
 image: /assets/img/twitter-logo.png
 share-img: /assets/img/twitter-logo.png

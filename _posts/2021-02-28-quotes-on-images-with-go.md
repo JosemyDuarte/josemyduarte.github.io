@@ -3,7 +3,7 @@ layout: post
 published: true
 title: 'Putting Text on an Image with Golang'
 subtitle: 'Running it locally, on GCP or Heroku easily'
-share-description: "How to write text on an image in Go with the gg library, explained step by step, plus a service you can run locally, on GCP or on Heroku."
+share-description: "How to write text on an image in Go with the gg library, step by step. The example is a service you can run locally, on GCP or on Heroku."
 date: '2021-02-28'
 image: /assets/img/devs-quotes-logo-black.png
 share-img: /assets/img/devs-quotes-logo-black.png

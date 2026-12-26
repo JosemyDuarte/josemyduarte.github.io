@@ -6,6 +6,6 @@ image: /assets/img/hello_world.jpeg
 published: true
 date: '2017-06-25'
 subtitle: Yohooo!
-share-description: "Primer post del blog de Josemy Duarte, un espacio para compartir experiencias sobre programación, desarrollo de software y nuevas tecnologías."
+share-description: "Primera entrada del blog de Josemy Duarte. Aquí comparto mis experiencias con la programación y el desarrollo de software."
 ---
 Este post marca el inicio de algo importante, algo impresionante: mi blog!

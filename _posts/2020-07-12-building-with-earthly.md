@@ -3,7 +3,7 @@ layout: post
 published: true
 title: 'Earthly + Quarkus Funqy'
 subtitle: 'Simplifying building automation'
-share-description: "What Earthly is and how I used it to test and build a native Quarkus Funqy application with reproducible, container-based builds."
+share-description: "What Earthly is and how I used it to test and build a native Quarkus Funqy application. The builds run in containers, so they are reproducible."
 date: '2020-07-12'
 image: /assets/img/earthly-logo.png
 share-img: /assets/img/earthly-logo.png
@@ -12,7 +12,7 @@ tags: [Java, Cloud, DevOps]
 
 There is a new building automation tool in the neighborhood named [Earthly](https://www.earthly.dev/). Its intention is to simplify CI pipelines. Nothing like an image to explain it better:
 
-![Diagram: Earthly replaces the Dockerfile, Makefile and Bash layer between the CI system and the build tools](/assets/img/earthly-integration-diagram.webp){: width="1234" height="293"}
+![Diagram of a build where Earthly replaces the Dockerfile, Makefile and Bash layer between the CI system and the build tools](/assets/img/earthly-integration-diagram.webp){: width="1234" height="293"}
 
 I would describe it as a [docker multistage build](https://docs.docker.com/develop/develop-images/multistage-build/) with batteries. It actually has a Docker-like syntax. 
 

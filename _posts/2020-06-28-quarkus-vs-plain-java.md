@@ -26,11 +26,11 @@ I developed two simple projects: one with Java 8 with the default DynamoDB clien
 
 ### Plain Java 8
 
-![CloudWatch logs of the plain Java 8 Lambda: 24,796 ms for the first request, then between 386 and 549 ms](/assets/img/java-lambda-cloudwatch.webp){: width="2774" height="985" loading="lazy"}
+![CloudWatch logs of the plain Java 8 Lambda. The first request takes 24,796 ms and the next ones between 386 and 549 ms](/assets/img/java-lambda-cloudwatch.webp){: width="2774" height="985" loading="lazy"}
 
 ### Quarkus Java 11
 
-![CloudWatch logs of the Quarkus Lambda: 8,906 ms for the first request, then between 399 and 679 ms](/assets/img/quarkus-lambda-cloudwatch.webp){: width="2782" height="1340" loading="lazy"}
+![CloudWatch logs of the Quarkus Lambda. The first request takes 8,906 ms and the next ones between 399 and 679 ms](/assets/img/quarkus-lambda-cloudwatch.webp){: width="2782" height="1340" loading="lazy"}
 
 So, in terms of cold start, we can appreciate that for the first request Plain Java 8 took almost **24800ms** to finish while Quarkus did it in less than half with **9000ms**.
 

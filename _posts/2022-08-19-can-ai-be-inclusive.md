@@ -1,8 +1,8 @@
 ---
 layout: post
 title: Can AI be racist?
-subtitle: Exploring bias on AI image generation
-share-description: "Can AI be racist? I gave Midjourney and Stable Diffusion the same prompts to explore bias in AI image generation and where that bias comes from."
+subtitle: Exploring bias in AI image generation
+share-description: "Can AI be racist? I gave Midjourney and Stable Diffusion the same prompts to look for bias in their images. I also explain where the bias comes from."
 date: 2022-08-19
 image: /assets/img/midjourney_logo.png
 share-img: /assets/img/midjourney_logo.png
