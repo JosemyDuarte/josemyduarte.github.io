@@ -17,6 +17,7 @@ Values go through jsonify, so they must be the raw front matter and not the esca
   {%- endcase -%}
   {%- assign sd_profiles = sd_profiles | push: sd_profile -%}
 {%- endfor -%}
+{%- if site.author-portfolio -%}{%- assign sd_profiles = sd_profiles | push: site.author-portfolio -%}{%- endif -%}
 {%- capture sd_person -%}
 {
       "@type": "Person",

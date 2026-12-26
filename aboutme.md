@@ -10,7 +10,7 @@ I'm Josemy Duarte, a software engineer with more than eight years of experience.
 
 On this blog I write about what I learn building software.
 
-For my professional background, see my [LinkedIn](https://www.linkedin.com/in/josemyduarte/). If you have a question, [send me an email](mailto:{{ site.social-network-links.email }}).
+You can see some of the things I have built on [my portfolio](https://dute.dev/). For my professional background, see my [LinkedIn](https://www.linkedin.com/in/josemyduarte/). If you have a question, [send me an email](mailto:{{ site.social-network-links.email }}).
 
 ## A little history...
 
