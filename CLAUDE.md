@@ -42,6 +42,8 @@ bundle exec appraisal jekyll-4 jekyll build --future   # one Jekyll version only
 
 **Colours.** Set in `_config.yml` and taken from the logo: ink `#263238`, link blue `#1667E3`, and a muted grey `#5B6870` (`--mid-col` in `beautifuljekyll.css`) for secondary text. All three pass 4.5:1 on white and on the code background `#F4F6F8`, so check any new colour against that.
 
+**Icons.** No icon font is loaded: the search icon is an inline SVG in `_includes/nav.html`. The theme's `social-share.html` and `social-networks-links.html` still use Font Awesome classes, so turning either on needs SVG icons first.
+
 **Languages.** Pages are marked `lang="en"` unless their front matter sets `language`. Spanish posts need `language: es`; the home page and the topics page use it to mark their entries too.
 
 **Defaults.** `_config.yml` `defaults` assigns `layout: post` (with read time; share buttons and comments off) to posts and `layout: page` to everything else.
