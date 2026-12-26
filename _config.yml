@@ -21,6 +21,10 @@ author: Josemy Duarte
 # Page about the author, used in the article metadata and structured data
 author-url: "/aboutme/"
 
+# The author's portfolio, added to their profiles in the structured data.
+# It is also linked from navbar-links, url-pretty (the footer) and aboutme.md.
+author-portfolio: "https://dute.dev/"
+
 # Canonical address of the site. Used to build absolute URLs for canonical tags,
 # Open Graph tags, the sitemap and the RSS feed.
 url: "https://blog.dute.dev"
@@ -33,6 +37,7 @@ navbar-links:
   Home: "https://blog.dute.dev/"
   Topics: "tags"
   About: "aboutme"
+  Portfolio: "https://dute.dev/"
 
 ################
 # --- Logo --- #
@@ -116,7 +121,9 @@ share-links-active:
 
 # How to display the link to your website in the footer
 # Remove this if you don't want a link in the footer
-# url-pretty: "MyWebsite.com"  # eg. "deanattali.com/beautiful-jekyll"
+url-pretty: "dute.dev"
+# Where that link goes. Without it, the home page.
+url-canonical: "https://dute.dev/"
 
 # Add the website title to the title of every page
 title-on-all-pages: true

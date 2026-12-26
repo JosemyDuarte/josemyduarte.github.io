@@ -21,8 +21,8 @@
             </div>
           </li>
         {% else %}
-          {%- comment %} The site name links home too, so phones have room for the rest {% endcomment %}
-          <li class="nav-item{% if link[0] == 'Home' %} d-none d-md-block{% endif %}">
+          {%- comment %} The site name links home and the footer links to the portfolio, so phones have room for the rest {% endcomment %}
+          <li class="nav-item{% if link[0] == 'Home' %} d-none d-md-block{% elsif link[0] == 'Portfolio' %} d-none d-sm-block{% endif %}">
             <a class="nav-link" href="{{ link[1] | relative_url }}">{{ link[0] }}</a>
           </li>
         {%- endif -%}

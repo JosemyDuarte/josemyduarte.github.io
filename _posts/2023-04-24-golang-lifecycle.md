@@ -11,6 +11,9 @@ tags:
 published: true
 ---
 
+To shut down a Go application gracefully, listen for `SIGTERM`, stop accepting new requests, wait for the in-flight ones
+to finish, and only then close what they depend on, such as the database. Do it all under one deadline.
+
 All this started by noticing that my Go applications showed an increased number of errors when I was shutting them down. 
 After some investigation I found out that the problem was related to the lifecycle of the components of my application.
 Why was this happening? Because I was not shutting down my application gracefully. Meaning that I was not giving the
@@ -82,13 +85,16 @@ func (m *Manager) Register(component Component) {
 
 The `Start` method will start all the registered components of the application. It will iterate over the slice of components and call
 the `Start` method of each one of them. It will also wait for the `initReady` channel to be closed before moving on to the
-next component. This way, we can make sure that the components are started in the correct order. If the `Start` method of a
-component returns an error, the `Start` method of the `Manager` will publish the error in the `errCh` channel and return it. 
+next component. This way, we can make sure that the components are started in the correct order. If a component fails or
+takes too long to start, the `Start` method of the `Manager` will publish the error in the `errCh` channel and return
+without starting the rest.
 
 ```go
 func (m *Manager) Start() chan error {
 	log.Printf("Starting %d components...\n", len(m.components))
-	errCh := make(chan error, len(m.components))
+	// Room for one error per component, plus a start timeout,
+	// so that sending never blocks.
+	errCh := make(chan error, len(m.components)+1)
 
 	start := time.Now()
 
@@ -100,28 +106,32 @@ func (m *Manager) Start() chan error {
 		initReady := make(chan struct{})
 
 		// Start the component.
-		go func() {
-			errCh <- c.Start(initReady)
-		}()
+		go func(c Component) {
+			if err := c.Start(initReady); err != nil {
+				errCh <- fmt.Errorf("component %s failed: %w", c.Name(), err)
+			}
+		}(c)
 
-		// Wait for the component's initialization to complete.
+		// Wait for the component to be ready, to fail or to time out.
 		select {
 		case <-initReady:
 			log.Printf("Component %s initialization completed\n", c.Name())
+		case err := <-errCh:
+			errCh <- err // Leave the error for the caller.
+
+			return errCh
 		case <-time.After(c.StartTimeout()):
 			errCh <- StartTimeoutError{ComponentName: c.Name()}
 
 			return errCh
 		}
 
-		// Check for errors during startup.
+		// Don't start the next component if one has already failed.
 		select {
 		case err := <-errCh:
-			if err != nil {
-				errCh <- fmt.Errorf("failed to start component %s: %w", c.Name(), err)
+			errCh <- err
 
-				return errCh
-			}
+			return errCh
 		default:
 			log.Printf("Component %s started successfully\n", c.Name())
 		}
@@ -183,6 +193,85 @@ func (m *Manager) Shutdown(ctx context.Context, gracePeriod time.Duration) error
 	return nil
 }
 ```
+
+## Putting it together
+
+A web server is a good example of a component. It signals that it's ready once it is listening, and its `Shutdown` method
+uses [`http.Server.Shutdown`](https://pkg.go.dev/net/http#Server.Shutdown), which stops accepting new connections and waits
+for the in-flight requests to finish.
+
+```go
+type WebServer struct {
+	server *http.Server
+}
+
+func (w *WebServer) Name() string                { return "web-server" }
+func (w *WebServer) StartTimeout() time.Duration { return 5 * time.Second }
+
+func (w *WebServer) Start(initReady chan struct{}) error {
+	listener, err := net.Listen("tcp", w.server.Addr)
+	if err != nil {
+		return err
+	}
+
+	close(initReady)
+
+	// Serve returns ErrServerClosed after a normal shutdown.
+	if err := w.server.Serve(listener); !errors.Is(err, http.ErrServerClosed) {
+		return err
+	}
+
+	return nil
+}
+
+func (w *WebServer) Shutdown(ctx context.Context) error {
+	return w.server.Shutdown(ctx)
+}
+```
+
+Then, `main` starts the components and waits for a signal or an error. Kubernetes, Docker and systemd send `SIGTERM` to stop
+an application, and `Ctrl+C` sends `os.Interrupt`. Here, `database` is another `Component`, registered first because the web
+server depends on it.
+
+```go
+func main() {
+	signals, stop := signal.NotifyContext(context.Background(), syscall.SIGTERM, os.Interrupt)
+	defer stop()
+
+	manager := &Manager{}
+	manager.Register(database)
+	manager.Register(&WebServer{server: &http.Server{Addr: ":8080", Handler: handler}})
+
+	errCh := manager.Start()
+	exitCode := 0
+
+	select {
+	case <-signals.Done():
+		log.Println("Signal received, shutting down...")
+	case err := <-errCh:
+		log.Printf("Shutting down after an error: %v\n", err)
+		exitCode = 1
+	}
+
+	gracePeriod := 10 * time.Second
+	ctx, cancel := context.WithTimeout(context.Background(), gracePeriod)
+	defer cancel()
+
+	// The extra second lets the manager report which component ran out of time.
+	if err := manager.Shutdown(ctx, gracePeriod+time.Second); err != nil {
+		log.Printf("Shutdown failed: %v\n", err)
+		exitCode = 1
+	}
+
+	os.Exit(exitCode)
+}
+```
+
+There are two things to keep in mind. A signal received while the components are starting is handled once `Start` returns. And
+`Shutdown` is also called on components that never started, so it has to be safe in that case.
+
+Keep the grace period shorter than the one your platform gives you before it kills the process. Kubernetes waits 30 seconds
+by default and Docker waits 10, so with Docker you would need to lower this one or raise Docker's.
 
 ## The result
 
