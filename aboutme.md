@@ -1,20 +1,22 @@
 ---
 layout: page
 title: About me
-subtitle: Software engineer interested in backend, cloud and DevOps
-share-description: "Josemy Duarte is a software engineer interested in backend, cloud and DevOps. Read about his background and why he writes this blog."
+subtitle: Software engineer working on cloud systems and AdTech
+share-description: "Josemy Duarte is a software engineer with more than eight years of experience in cloud systems and AdTech. Read about his work and why he writes this blog."
 published: true
 ---
 
-I'm Josemy Duarte. I write here about what I learn building software. Most posts are about Go, Java, AWS and testing, and lately I also write about AI.
+I'm Josemy Duarte, a software engineer with more than eight years of experience. I help companies build cloud systems that scale without breaking the bank. I have been working on AdTech for many years, at [Unity](https://unity.com/) and Microsoft.
+
+I'm passionate about improving performance, reducing costs and mentoring teams. I have worked with many distributed and remote teams, and I ask stakeholders for their input. I'm not afraid of learning new things, and I'm comfortable wearing many hats.
+
+On this blog I write about what I learn building software. Most posts are about Go, Java, AWS and testing, and lately I also write about AI.
 
 For my professional background, see my [LinkedIn](https://www.linkedin.com/in/josemyduarte/). If you have a question, [send me an email](mailto:{{ site.social-network-links.email }}).
 
 ## A little history...
 
 I grew up in a small town in Venezuela. Since I was little, computers always caught my attention and in the midst of so much interest, added to the curiosity of a teenager, I damaged a few... However, it was not until college that I learned about the *art of programming*. So since 2010 I have been programming for fun and for work.
-
-I am currently at [Unity](https://unity.com/) giving my best, together with a great team, to facilitate the success of game creators.
 
 ## What do I like?
 
