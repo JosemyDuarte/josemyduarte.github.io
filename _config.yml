@@ -50,6 +50,7 @@ default-share-img: "/assets/img/social-card.png"
 
 # Small logo shown next to the name in the navigation bar
 logo: "/assets/img/logo.svg"
+logo-dark: "/assets/img/logo-dark.svg" # for dark mode
 
 # If you want to have an image logo in the top-left corner instead of having the title of the website,
 # then specify the following parameter
