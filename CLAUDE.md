@@ -58,7 +58,7 @@ bundle exec appraisal jekyll-4 jekyll build --future   # one Jekyll version only
 
 **Posts.** `_posts/YYYY-MM-DD-slug.md`, in English or Spanish. The permalink is `/:year-:month-:day-:title/`, so renaming a file breaks its published URL. Front matter follows recent posts: `title`, `subtitle`, `date`, `image`, `share-img`, `tags`, `published`. The home page lists only title, subtitle and date, so `image` is not shown anywhere; social cards read `share-img`.
 
-**Search snippets.** `_includes/head.html` builds the meta description from `share-description`, falling back to `subtitle` and then to the raw page source, which exposes Liquid on template pages. Give every post and page a `share-description` of 120-155 characters. `share-title` replaces a long `title` in the `<title>` tag and social cards only; `title-suffix` in `_config.yml` is appended to it.
+**Search snippets.** `_includes/head.html` builds the meta description from `share-description`, falling back to `subtitle` and then to the raw page source, which exposes Liquid on template pages. Give every post and page a `share-description` of 120-155 characters. `share-title` replaces a `title` that is long or doesn't name the subject, in the `<title>` tag and social cards only; `title-suffix` in `_config.yml` is appended to it.
 
 **Fonts.** Atkinson Hyperlegible Next for text and headings, and Atkinson Hyperlegible Mono for code. `_layouts/base.html` loads them from Google Fonts and `assets/css/site.css` applies them. Put new site-specific CSS in that file too, because it loads after the theme and survives theme updates. It also loads after `dark.css`, so use the theme's colour variables there, or add the dark colour in the same file.
 

@@ -2,6 +2,7 @@
 layout: post
 published: true
 title: 'Earthly + Quarkus Funqy'
+share-title: "Build a native Quarkus app with Earthly"
 subtitle: 'Simplifying building automation'
 share-description: "What Earthly is and how I used it to test and build a native Quarkus Funqy application. The builds run in containers, so they are reproducible."
 date: '2020-07-12'

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Posture, productivity and prevention
+share-title: "Herman Miller Embody and ZSA Moonlander review"
 subtitle: Once constrained by tools, now empowered by them
 share-description: "After a back injury and constant tension, I bought a Herman Miller Embody chair and a ZSA Moonlander split keyboard. This is what changed."
 date: 2025-12-08

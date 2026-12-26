@@ -3,6 +3,7 @@ layout: post
 language: es
 published: true
 title: 'Superando la entrevista'
+share-title: "Consejos para una entrevista de programador"
 subtitle: La primera impresión importa
 share-description: "Consejos para una entrevista de trabajo como programador. Investiga la empresa y prepara buenas preguntas. También hablo de cómo llevar un rechazo."
 date: '2018-08-04'
