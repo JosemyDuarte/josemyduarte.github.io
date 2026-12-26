@@ -189,16 +189,14 @@ site-css:
 #################################
 
 # Fill in your Google Analytics gtag.js ID to track your website using gtag
-gtag: "UA-67420525-2"
-
-# Fill in your Google Analytics ID to track your website using Google Analytics
-google_analytics: "G-BLZRESCEFP"
+gtag: "G-BLZRESCEFP"
 
 # Fill in your Cloudflare Analytics beacon token to track your website using Cloudflare Analytics
 #cloudflare_analytics: ""
 
 # Google Tag Manager ID
-gtm: "GTM-TD8FCBH"
+# Leave this off while `gtag` is set: a GA4 tag inside the container would count every visit twice
+#gtm: ""
 
 # Matomo (aka Piwik) Web statistics
 # Uncomment the following section to enable Matomo. The opt-out parameter controls
