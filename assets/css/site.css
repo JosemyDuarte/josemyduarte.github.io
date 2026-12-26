@@ -27,13 +27,16 @@ pre {
   }
 }
 
-.highlight > pre {
-  background:
-    linear-gradient(to right, var(--code-block-col) 30%, transparent) 0 0 / 40px 100% no-repeat local,
-    linear-gradient(to left, var(--code-block-col) 30%, transparent) 100% 0 / 40px 100% no-repeat local,
-    linear-gradient(to right, var(--code-shadow-col), transparent) 0 1px / 14px calc(100% - 2px) no-repeat scroll,
-    linear-gradient(to left, var(--code-shadow-col), transparent) 100% 1px / 14px calc(100% - 2px) no-repeat scroll,
-    var(--code-block-col);
+/* Printed code wraps, so it needs no shadows */
+@media screen {
+  .highlight > pre {
+    background:
+      linear-gradient(to right, var(--code-block-col) 30%, transparent) 0 0 / 40px 100% no-repeat local,
+      linear-gradient(to left, var(--code-block-col) 30%, transparent) 100% 0 / 40px 100% no-repeat local,
+      linear-gradient(to right, var(--code-shadow-col), transparent) 0 1px / 14px calc(100% - 2px) no-repeat scroll,
+      linear-gradient(to left, var(--code-shadow-col), transparent) 100% 1px / 14px calc(100% - 2px) no-repeat scroll,
+      var(--code-block-col);
+  }
 }
 
 /* High contrast modes replace the background colour but not the gradients */
