@@ -72,6 +72,9 @@
   {% include cloudflare_analytics.html %}
   {% include mathjax.html %}
 
+  {% comment %} The text font, declared in assets/css/site.css. The URLs must match or it downloads twice {% endcomment %}
+  <link rel="preload" href="{{ '/assets/fonts/atkinson-hyperlegible-next-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+
   {% if layout.common-ext-css %}
   {% for css in layout.common-ext-css %}
   {% include ext-css.html css=css %}

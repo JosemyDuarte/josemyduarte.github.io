@@ -2,8 +2,6 @@
 layout: null
 ---
 
-@import url("pygment_highlights.css");
-
 :root {
   /* config file CSS variables */
   --page-col: {{ site.page-col | default: "#FFFFFF" }};
