@@ -453,11 +453,20 @@ footer p.text-muted {
 footer a {
   color: var(--footer-link-col);
 }
-footer .footer-links a {
-  color: var(--text-col);
+footer .footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0 1.25rem;
+  list-style: none;
+  margin: 0 0 1rem;
+  padding: 0;
+  font-family: var(--header-font);
 }
-footer .footer-links .fa-inverse {
-  color: var(--page-col);
+footer .footer-links a {
+  display: inline-block;
+  padding: 0.5rem 0;
+  color: var(--text-col);
 }
 
 footer a:hover,
@@ -494,7 +503,7 @@ footer .footer-custom-content {
     padding: 3.125rem 0;
   }
   footer .footer-links {
-    font-size: 1.125rem;
+    font-size: 1rem;
   }
   footer .copyright {
     font-size: 1rem;
@@ -939,6 +948,31 @@ nav.top-nav-short-permanent ~ header > .intro-header.big-img {
   color: var(--page-col);
   border: 1px solid var(--hover-col);
   background-color: var(--hover-col);
+}
+
+/* Links to the previous and next post */
+.post-nav {
+  display: grid;
+  gap: 1rem 2rem;
+  margin-top: 2.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid #DDE3E6;
+  font-family: var(--header-font);
+  line-height: 1.4;
+}
+.post-nav-label {
+  display: block;
+  font-size: 0.875rem;
+  color: #5B6870;
+}
+@media (min-width: 768px) {
+  .post-nav {
+    grid-template-columns: 1fr 1fr;
+  }
+  .post-nav-next {
+    grid-column: 2;
+    text-align: right;
+  }
 }
 
 /* --- Tables --- */

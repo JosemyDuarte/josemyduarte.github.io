@@ -1,0 +1,18 @@
+{%- comment -%} Text version of the theme's social-networks-links.html, for the networks this site uses {%- endcomment -%}
+<ul class="footer-links">
+{%- for network in site.social-network-links -%}
+  {%- assign label = "" -%}
+  {%- case network[0] -%}
+    {%- when "rss" -%}{%- if network[1] -%}{%- assign label = "RSS" -%}{%- assign href = "/feed.xml" | relative_url -%}{%- endif -%}
+    {%- when "email" -%}{%- assign label = "Email" -%}{%- assign href = "mailto:" | append: network[1] -%}
+    {%- when "github" -%}{%- assign label = "GitHub" -%}{%- assign href = "https://github.com/" | append: network[1] -%}
+    {%- when "twitter" -%}{%- assign label = "X" -%}{%- assign href = "https://twitter.com/" | append: network[1] -%}
+    {%- when "instagram" -%}{%- assign label = "Instagram" -%}{%- assign href = "https://www.instagram.com/" | append: network[1] -%}
+    {%- when "linkedin" -%}{%- assign label = "LinkedIn" -%}{%- assign href = "https://linkedin.com/in/" | append: network[1] -%}
+    {%- when "telegram" -%}{%- assign label = "Telegram" -%}{%- assign href = "https://t.me/" | append: network[1] -%}
+  {%- endcase -%}
+  {%- if label != "" %}
+  <li><a href="{{ href }}">{{ label }}</a></li>
+  {%- endif -%}
+{%- endfor %}
+</ul>
