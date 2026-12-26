@@ -128,3 +128,9 @@ pre {
     background-image: none;
   }
 }
+
+.author-bio {
+  margin: 2rem 0;
+  color: var(--mid-col);
+  font-size: 1rem;
+}

@@ -25,6 +25,11 @@ author-url: "/aboutme/"
 # It is also linked from navbar-links, url-pretty (the footer) and aboutme.md.
 author-portfolio: "https://dute.dev/"
 
+# Shown after the author's name at the end of every post, in the language of the post
+author-bio:
+  en: "is a software engineer at Microsoft, working on cloud systems and AdTech. Before that, he worked at Unity."
+  es: "es ingeniero de software en Microsoft, donde trabaja en sistemas cloud y AdTech. Antes trabajó en Unity."
+
 # Canonical address of the site. Used to build absolute URLs for canonical tags,
 # Open Graph tags, the sitemap and the RSS feed.
 url: "https://blog.dute.dev"

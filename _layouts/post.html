@@ -52,6 +52,11 @@ layout: base
         </div>
       {% endif %}
 
+      {% unless page.author %}
+        {% assign bio_language = page.language | default: 'en' %}
+        <p class="author-bio"><a href="{{ site.author-url | relative_url }}" rel="author">{{ site.author }}</a> {{ site.author-bio[bio_language] | default: site.author-bio.en }}</p>
+      {% endunless %}
+
       {% if page.after-content %}
         <div class="after-content">
           {% for file in page.after-content %}
