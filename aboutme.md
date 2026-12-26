@@ -2,15 +2,20 @@
 layout: page
 title: About me
 subtitle: Software engineer working on cloud systems and AdTech
-share-description: "Josemy Duarte is a software engineer with more than eight years of experience in cloud systems and AdTech. Read about his work and why he writes this blog."
+share-title: "About Josemy Duarte, software engineer"
+share-description: "Josemy Duarte is a software engineer at Microsoft, previously at Unity, with more than 10 years of experience. See his results at work and contact details."
 published: true
 ---
 
-I'm Josemy Duarte, a software engineer with more than eight years of experience. I help companies build cloud systems that scale without breaking the bank. I have been working on AdTech for many years, first at Unity and now at Microsoft, in advertising for its game studios.
+I'm Josemy Duarte, a software engineer at Microsoft, where I work on advertising for its game studios. Before that, I worked on AdTech at Unity. I have more than 10 years of experience building cloud systems that scale without breaking the bank.
 
-On this blog I write about what I learn building software.
+You can find me on [GitHub](https://github.com/JosemyDuarte) and [LinkedIn](https://www.linkedin.com/in/josemyduarte/), see what I have built on [my portfolio](https://dute.dev/), or [send me an email](mailto:{{ site.social-network-links.email }}).
 
-You can see some of the things I have built on [my portfolio](https://dute.dev/). For my professional background, see my [LinkedIn](https://www.linkedin.com/in/josemyduarte/). If you have a question, [send me an email](mailto:{{ site.social-network-links.email }}).
+## Results at work
+
+- **Unity, senior software engineer.** I led the redesign of one of the oldest services in the ads platform, which cut costs by more than $2 million and improved the performance of the ad network. I also reduced the resources used by the staging environment, saving over $1.2 million a year.
+- **LeadTech, software engineer.** I integrated Amazon Pay and implemented the European payment rules (PSD2) on a SaaS platform with millions of registered users, running on AWS.
+- **RocketROI, tech lead and backend developer.** I rebuilt the engine that synchronizes Google, Amazon, Facebook and Bing ads with Scala and Spark, and doubled its speed.
 
 ## A little history...
 
