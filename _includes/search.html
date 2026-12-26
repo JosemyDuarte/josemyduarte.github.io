@@ -1,20 +1,18 @@
 {% if site.post_search %}
 
-<div id="beautifuljekyll-search-overlay" role="dialog" aria-modal="true" aria-label="Search posts">
+<div id="beautifuljekyll-search-overlay" role="dialog" aria-modal="true" aria-label="Search posts" data-corpus="{{ '/assets/data/searchcorpus.json' | relative_url }}">
+  <div id="search-panel">
+    <div id="search-bar">
+      <input type="text" id="nav-search-input" placeholder="Search posts" aria-label="Search posts" autocomplete="off">
+      <button type="button" id="nav-search-exit" title="Exit search" aria-label="Close search">✕</button>
+    </div>
+    <div id="search-status" class="sr-only" role="status"></div>
+    <p id="search-message" hidden></p>
+    <ul id="search-results-container"></ul>
+    <template id="search-no-results">No posts match "<span></span>". <a href="{{ '/tags/' | relative_url }}">Browse all topics</a>.</template>
+  </div>
 
-  <button type="button" id="nav-search-exit" title="Exit search" aria-label="Close search">✕</button>
-  <input type="text" id="nav-search-input" placeholder="Search" aria-label="Search posts">
-  <div id="search-status" class="sr-only" role="status"></div>
-  <ul id="search-results-container"></ul>
-  
-  <script src="https://unpkg.com/simple-jekyll-search@latest/dest/simple-jekyll-search.min.js"></script>
-  <script>
-    SimpleJekyllSearch({
-      searchInput: document.getElementById('nav-search-input'),
-      resultsContainer: document.getElementById('search-results-container'),
-      json: '{{ site.baseurl }}/assets/data/searchcorpus.json' 
-    });
-  </script>
+  <script src="{{ '/assets/js/search.js' | relative_url }}" defer></script>
 </div>
 
 {% endif %}

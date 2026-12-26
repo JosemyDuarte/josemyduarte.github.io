@@ -154,7 +154,7 @@ let BeautifulJekyllJS = {
 
     // Clicking the background closes the search
     overlay.click(function(e) {
-      if (e.target === overlay[0]) {
+      if (e.target === overlay[0] || e.target.id === "search-panel") {
         closeSearch();
       }
     });
@@ -177,23 +177,6 @@ let BeautifulJekyllJS = {
         first.focus();
       }
     });
-
-    // Tell screen readers how many results there are, once the user pauses typing
-    const results = document.getElementById("search-results-container");
-    let statusTimer = null;
-    new MutationObserver(function() {
-      clearTimeout(statusTimer);
-      statusTimer = setTimeout(function() {
-        const count = results.querySelectorAll("a").length;
-        let message = "";
-        if (count > 0) {
-          message = count + (count === 1 ? " result" : " results");
-        } else if ($("#nav-search-input").val().trim() !== "") {
-          message = "No results found";
-        }
-        $("#search-status").text(message);
-      }, 500);
-    }).observe(results, { childList: true });
   }
 };
 
