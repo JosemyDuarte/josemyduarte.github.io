@@ -286,8 +286,7 @@ stopped without finishing its work, and no component should be started before al
 have been started. We have complete control over the order in which the components are started and stopped.
 
 Feel free to check out the full code on [GitHub](https://github.com/JosemyDuarte/ComponentManager). There are some tests and 
-a simple example of how to use the `Manager` struct. The repository still has the first version of `Start`, without the
-correction above.
+a simple example of how to use the `Manager` struct. 
 
 Being honest, I don't know if this is the best way to manage the lifecycle of the components of a Golang application, or if I 
 just reinvented the wheel. I would love to hear your thoughts on this. If you have any suggestions or improvements, you 
