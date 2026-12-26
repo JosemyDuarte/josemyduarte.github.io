@@ -1,0 +1,12 @@
+/* Site-specific styles, loaded after the theme so they survive theme updates */
+
+:root {
+  --body-font: 'Atkinson Hyperlegible Next', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --header-font: var(--body-font);
+  --code-font: 'Atkinson Hyperlegible Mono', SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+code,
+pre {
+  font-family: var(--code-font);
+}

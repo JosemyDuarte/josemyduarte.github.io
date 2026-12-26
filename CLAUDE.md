@@ -58,6 +58,8 @@ bundle exec appraisal jekyll-4 jekyll build --future   # one Jekyll version only
 
 **Search snippets.** `_includes/head.html` builds the meta description from `share-description`, falling back to `subtitle` and then to the raw page source, which exposes Liquid on template pages. Give every post and page a `share-description` of 120-155 characters. `share-title` replaces a long `title` in the `<title>` tag and social cards only; `title-suffix` in `_config.yml` is appended to it.
 
+**Fonts.** Atkinson Hyperlegible Next for text and headings, and Atkinson Hyperlegible Mono for code. `_layouts/base.html` loads them from Google Fonts and `assets/css/site.css` applies them. Put new site-specific CSS in that file too, because it loads after the theme and survives theme updates. It also loads after `dark.css`, so use the theme's colour variables there, or add the dark colour in the same file.
+
 **CMS.** `admin/` is a Netlify CMS editor that commits to `release`. The fields in `admin/config.yml` mirror post front matter, so change both together. `admin/` is kept out of the sitemap.
 
 **Generated data.** `assets/data/searchcorpus.json` is a Liquid template that builds the index for the navbar search, including the full text of every post. `assets/js/search.js` downloads it when search first opens, then matches and ranks the posts. `feed.xml` and `tags.html` are generated the same way.
