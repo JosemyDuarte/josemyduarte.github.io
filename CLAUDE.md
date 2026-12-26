@@ -42,7 +42,7 @@ bundle exec appraisal jekyll-4 jekyll build --future   # one Jekyll version only
 
 **Colours.** Set in `_config.yml` and taken from the logo: ink `#263238`, link blue `#1667E3`, and a muted grey `#5B6870` (`--mid-col` in `beautifuljekyll.css`) for secondary text. All three pass 4.5:1 on white and on the code background `#F4F6F8`, so check any new colour against that.
 
-**Languages.** Pages are marked `lang="en"` unless their front matter sets `language`. Spanish posts need `language: es`; the home page and tag index use it to mark their entries too.
+**Languages.** Pages are marked `lang="en"` unless their front matter sets `language`. Spanish posts need `language: es`; the home page and the topics page use it to mark their entries too.
 
 **Defaults.** `_config.yml` `defaults` assigns `layout: post` (with share buttons and read time, comments off) to posts and `layout: page` to everything else.
 
@@ -51,6 +51,8 @@ bundle exec appraisal jekyll-4 jekyll build --future   # one Jekyll version only
 **Structured data.** `_includes/structured-data.html` emits JSON-LD: `BlogPosting` on posts and `WebSite` on the home page. Set `last-updated` in the front matter when revising a post; it feeds `dateModified`, `article:modified_time` and the visible "Last updated" date.
 
 **Home page.** `index.html` lists every post by year, using `layout: base` and its own intro. There is no pagination. No page uses the theme's `_layouts/home.html`, so editing it changes nothing on the site.
+
+**Topics.** A post's `tags` are its topics, listed at `/tags/`. Use one to three of the existing ones rather than adding near-duplicates: AI, Career, Cloud, DevOps, Go, Java, Mobile, Productivity, Software design, Testing.
 
 **Posts.** `_posts/YYYY-MM-DD-slug.md`, in English or Spanish. The permalink is `/:year-:month-:day-:title/`, so renaming a file breaks its published URL. Front matter follows recent posts: `title`, `subtitle`, `date`, `image`, `share-img`, `tags`, `published`. The home page lists only title, subtitle and date, so `image` is not shown anywhere; social cards read `share-img`.
 

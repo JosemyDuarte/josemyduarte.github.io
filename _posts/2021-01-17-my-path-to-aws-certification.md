@@ -8,7 +8,7 @@ share-description: "How I prepared for and passed the AWS Solutions Architect As
 date: '2021-01-17'
 image: /assets/img/aws-certification-logo.png
 share-img: /assets/img/aws-certification-logo.png
-tags: [aws, certification]
+tags: [Cloud, Career]
 ---
 
 I finally got the AWS certification 🤓! I read many stories about how people prepare to pass this exam. Everyone has their own way of learning so I wanted to build my own strategy out of all the things that I felt could help me from the experiences of others. Now I want to share how I did it, hoping I can help someone.

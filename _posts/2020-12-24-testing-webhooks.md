@@ -7,7 +7,7 @@ share-description: "How to automate tests that wait for a webhook, using Testcon
 date: '2020-12-24'
 image: /assets/img/testcontainer-logo.png
 share-img: /assets/img/testcontainer-logo.png
-tags: [java, test, automation, docker]
+tags: [Testing, Java]
 ---
 Has it happened to you that you are coding a test that requires you to wait for a webhook notification? It is a problem because normally the third-party service is outside your network and your machine will not hear their notification unless you provide them with your public IP, and sometimes the public IP is not a feasible option.
 

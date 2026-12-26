@@ -8,7 +8,7 @@ share-description: "Qué es el TDD estilo Londres (outside-in), en qué se difer
 date: '2018-12-09'
 image: /assets/img/london-logo.png
 share-img: /assets/img/doubleloop.png
-tags: [programming, tdd, java]
+tags: [Testing, Software design, Java]
 ---
 
 Hace ya algunos años se habla mucho de TDD; principalmente sobre como puede mejorar tu confianza en el código y a la vez de cierta forma documentar lo que se espera de él, facilitando la incorporación de otros desarrolladores y de nuevos features. Algunos lo llaman Test Driven Development, pero a mi me parece más apropiada la palabra *Design*, ya que su implementación influye de forma significativa en la estructura del diseño del sistema.

@@ -3,8 +3,6 @@ layout: post
 language: es
 title: First post!
 image: /assets/img/hello_world.jpeg
-tags:
-  - random
 published: true
 date: '2017-06-25'
 subtitle: Yohooo!

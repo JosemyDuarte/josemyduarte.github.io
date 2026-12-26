@@ -7,7 +7,7 @@ share-description: "What Earthly is and how I used it to test and build a native
 date: '2020-07-12'
 image: /assets/img/earthly-logo.png
 share-img: /assets/img/earthly-logo.png
-tags: [cloud, serverless, quarkus, earthly]
+tags: [Java, Cloud, DevOps]
 ---
 
 There is a new building automation tool in the neighborhood named [Earthly](https://www.earthly.dev/). Its intention is to simplify CI pipelines. Nothing like an image to explain it better:

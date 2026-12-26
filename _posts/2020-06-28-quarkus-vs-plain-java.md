@@ -7,7 +7,7 @@ share-description: "A small AWS Lambda benchmark comparing Quarkus on Java 11 wi
 date: '2020-06-28'
 image: /assets/img/quarkus_logo.png
 share-img: /assets/img/quarkus_logo.png
-tags: [serverless, code, aws, benchmark]
+tags: [Java, Cloud]
 ---
 
 ## TL;DR

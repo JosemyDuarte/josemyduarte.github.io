@@ -7,8 +7,7 @@ date: 2023-04-24
 image: /assets/img/golang-logo.jpg
 share-img: /assets/img/golang-logo.jpg
 tags:
-  - golang
-  - examples
+  - Go
 published: true
 ---
 

@@ -7,7 +7,7 @@ share-description: "Build a simple Telegram bot with the Serverless Framework: a
 date: '2019-12-29'
 image: /assets/img/botfather.png
 share-img: /assets/img/botfather.png
-tags: [serverless, code]
+tags: [Cloud]
 ---
 In this post I want to show how I build a simple Telegram bot using serverless functions and using a tool that helped me to develop and test everything locally. I have never built a Telegram bot before, nor have I developed anything serverless or programmed in JS, so it is done by and for beginners. But first, some concepts.
 

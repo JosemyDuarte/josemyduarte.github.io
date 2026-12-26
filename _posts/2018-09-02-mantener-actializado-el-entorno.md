@@ -9,7 +9,7 @@ share-description: "Cómo usar un git hook post-merge para actualizar automátic
 date: '2018-09-02'
 image: /assets/img/git-logo.png
 share-img: /assets/img/git-hooks.jpg
-tags: [devops, git]
+tags: [DevOps]
 ---
 
 Vuelven de vacaciones a la oficina y se encuentran con decenas de correos, y entre ellos alguno sobre actualizar "*X*" variable de entorno, o sobre la creación de un nuevo microservicio por lo que debes actualizar tu ```/etc/hosts``` con el nuevo dominio. Naturalmente, seguir esta "metodología" mantiene altas las probabilidades de dejar pasar accidentalmente algunos de estos correos y luego pasar horas averiguando porque "sin ninguna razón aparente" cierto proyecto ha dejado de funcionar.

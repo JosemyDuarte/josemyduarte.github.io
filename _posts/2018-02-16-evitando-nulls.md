@@ -6,7 +6,7 @@ title: 'Errores de novato'
 subtitle: Evitando NullPointerExceptions
 share-description: "Cómo evitar NullPointerException en Java: devuelve colecciones vacías y usa Optional en lugar de retornar null, con ejemplos de código."
 date: '2018-02-15'
-tags: [programming, java, tips]
+tags: [Java, Software design]
 share-img: /assets/img/null-pointer-exception.png
 image: /assets/img/java_coffee.jpg
 ---
