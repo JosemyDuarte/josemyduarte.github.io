@@ -3,6 +3,7 @@ layout: post
 language: es
 published: true
 title: 'Errores de novato'
+share-title: "Cómo evitar NullPointerException en Java"
 subtitle: Evitando NullPointerExceptions
 share-description: "Cómo evitar NullPointerException en Java. Devuelve colecciones vacías y usa Optional en lugar de retornar null. Incluye ejemplos de código."
 date: '2018-02-15'

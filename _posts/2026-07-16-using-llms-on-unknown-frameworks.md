@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Using LLMs on an Unknown Framework
+share-title: "Building TRMNL plugins with Claude"
 subtitle: A workflow for giving Claude the context and feedback it needs
 share-description: "I got Claude to build plugins for TRMNL, a framework it knew little about. I gave it visual feedback, the right context and reusable skills."
 date: 2026-07-16
