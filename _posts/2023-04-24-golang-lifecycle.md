@@ -4,7 +4,6 @@ title: How to shut down a Go application gracefully
 subtitle: An approach to manage the lifecycle of a Go application
 share-description: "How to shut down a Go application gracefully. Start its components in order, stop them in reverse and let the in-flight requests finish."
 date: 2023-04-24
-last-updated: 2026-12-26
 image: /assets/img/golang-logo.jpg
 share-img: /assets/img/golang-logo.jpg
 tags:
@@ -143,11 +142,6 @@ func (m *Manager) Start() chan error {
 	return errCh
 }
 ```
-
-**Correction (December 2026):** the first version of this method could hang forever. The channel only had room for one result
-per component. If all of them had already returned, for example a single component that failed before closing `initReady`,
-publishing the timeout error blocked. The version above has room for both, and it returns as soon as a component fails instead
-of waiting for the timeout.
 
 The `Shutdown` method will stop all the registered components of the application. It will iterate over the slice of components in reverse order and call
 the `Shutdown` method of each one of them and wait for it to finish before moving on to the next component. 
