@@ -8,8 +8,6 @@ published: true
 
 I'm Josemy Duarte, a software engineer with more than eight years of experience. I help companies build cloud systems that scale without breaking the bank. I have been working on AdTech for many years, first at Unity and now at Microsoft, in advertising for its game studios.
 
-I'm passionate about improving performance, reducing costs and mentoring teams. I have worked with many distributed and remote teams, and I ask stakeholders for their input. I'm not afraid of learning new things, and I'm comfortable wearing many hats.
-
 On this blog I write about what I learn building software.
 
 For my professional background, see my [LinkedIn](https://www.linkedin.com/in/josemyduarte/). If you have a question, [send me an email](mailto:{{ site.social-network-links.email }}).
