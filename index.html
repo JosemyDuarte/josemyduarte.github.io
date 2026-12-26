@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: base
 title: Josemy Duarte
 subtitle: Backend, cloud, and software engineering notes
 share-title: "Josemy Duarte | Backend, Cloud & Software Engineering"
@@ -8,37 +8,33 @@ use-site-title: true
 published: true
 ---
 
-<div class="posts-list">
-  {% for post in paginator.posts %}
-  <article class="post-preview"{% if post.language %} lang="{{ post.language }}"{% endif %}>
-    <a href="{{ post.url | relative_url }}">
-      <h2 class="post-title">{{ post.title }}</h2>
+<main class="container-md">
+  <div class="row">
+    <div class="col-xl-8 offset-xl-2 col-lg-10 offset-lg-1">
 
-      {% if post.subtitle %}
-      <p class="post-subtitle">{{ post.subtitle }}</p>
-      {% endif %}
-    </a>
+      <header class="home-intro">
+        <h1>{{ page.subtitle }}</h1>
+        <p>I'm Josemy Duarte, a software engineer. I write about what I learn building software. <a href="{{ '/aboutme/' | relative_url }}">More about me</a></p>
+      </header>
 
-    <p class="post-meta" lang="en">
-      Posted on {{ post.date | date: site.date_format }}
-    </p>
-  </article>
-  {% endfor %}
-</div>
+      {% assign years = site.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
+      {% for year in years %}
+      <section class="post-year" aria-labelledby="y{{ year.name }}">
+        <h2 id="y{{ year.name }}">{{ year.name }}</h2>
+        <ul>
+          {% for post in year.items %}
+          <li>
+            <a href="{{ post.url | relative_url }}"{% if post.language %} lang="{{ post.language }}"{% endif %}>
+              <span class="post-year-title">{{ post.title }}</span>
+              {% if post.subtitle %}<span class="post-year-subtitle">{{ post.subtitle }}</span>{% endif %}
+            </a>
+            <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%b %-d' }}</time>
+          </li>
+          {% endfor %}
+        </ul>
+      </section>
+      {% endfor %}
 
-{% if paginator.total_pages > 1 %}
-<nav aria-label="Posts">
-  <ul class="pagination main-pager">
-    {% if paginator.previous_page %}
-    <li class="page-item previous">
-      <a class="page-link" href="{{ paginator.previous_page_path | relative_url }}"><span aria-hidden="true">&larr;</span> Newer Posts</a>
-    </li>
-    {% endif %}
-    {% if paginator.next_page %}
-    <li class="page-item next">
-      <a class="page-link" href="{{ paginator.next_page_path | relative_url }}">Older Posts <span aria-hidden="true">&rarr;</span></a>
-    </li>
-    {% endif %}
-  </ul>
-</nav>
-{% endif %}
+    </div>
+  </div>
+</main>
