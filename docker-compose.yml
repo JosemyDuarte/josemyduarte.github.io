@@ -1,6 +1,6 @@
 services:
   jekyll:
-    image: ruby:3.1            # IMPORTANT: no "-alpine" suffix
+    image: ruby:3.4            # IMPORTANT: no "-alpine" suffix
     working_dir: /srv/jekyll
     volumes:
       - .:/srv/jekyll
@@ -10,7 +10,6 @@ services:
       bash -lc "
         apt-get update &&
         apt-get install -y --no-install-recommends git build-essential &&
-        gem update --system 3.3.22 &&
         git config --global --add safe.directory /srv/jekyll &&
         bundle install &&
         bundle exec jekyll serve --host 0.0.0.0

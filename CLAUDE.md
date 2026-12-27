@@ -13,18 +13,18 @@ Josemy Duarte's personal blog (https://blog.dute.dev), a Jekyll site built on a 
 There are no tests or linters. A successful build is the check.
 
 ```bash
-docker compose up                      # serve on http://localhost:4000 (Ruby 3.1 container)
+docker compose up                      # serve on http://localhost:4000 (Ruby 3.4 container)
 ```
 
-With a local Ruby (3.1+; the macOS system Ruby is too old):
+With a local Ruby (3.4, like the deploy; the macOS system Ruby is too old):
 
 ```bash
 bundle install
 bundle exec jekyll serve               # local server
-bundle exec jekyll build               # what the deploy runs (Ruby 3.1, JEKYLL_ENV=production)
+bundle exec jekyll build               # what the deploy runs (Ruby 3.4, JEKYLL_ENV=production)
 ```
 
-CI (`.github/workflows/ci.yml`, Ruby 3.3) builds against both Jekyll 3.9 and 4.3 through Appraisal, including future-dated posts:
+CI (`.github/workflows/ci.yml`, Ruby 3.4) builds against both Jekyll 3.9 and 4.3 through Appraisal, including future-dated posts:
 
 ```bash
 bundle exec appraisal install
@@ -63,8 +63,6 @@ bundle exec appraisal jekyll-4 jekyll build --future   # one Jekyll version only
 **Search snippets.** `_includes/head.html` builds the meta description from `share-description`, falling back to `subtitle` and then to the raw page source, which exposes Liquid on template pages. Give every post and page a `share-description` of 120-155 characters. `share-title` replaces a `title` that is long or doesn't name the subject, in the `<title>` tag and social cards only; `title-suffix` in `_config.yml` is appended to it.
 
 **Fonts.** Atkinson Hyperlegible Next for text and headings, and Atkinson Hyperlegible Mono for code. The files are in `assets/fonts/`; `assets/css/site.css` declares and applies them, and `preload-font` in `_layouts/base.html` preloads the main one, so keep its path the same in both. Put new site-specific CSS in that file too, because it loads after the theme and survives theme updates. It also loads after `dark.css`, so use the theme's colour variables there, or add the dark colour in the same file.
-
-**CMS.** `admin/` is a Netlify CMS editor that commits to `release`. The fields in `admin/config.yml` mirror post front matter, so change both together. `admin/` is kept out of the sitemap.
 
 **Generated data.** `assets/data/searchcorpus.json` is a Liquid template that builds the index for the navbar search, including the full text of every post. `assets/js/search.js` downloads it when search first opens, then matches and ranks the posts. `feed.xml` and `tags.html` are generated the same way.
 
