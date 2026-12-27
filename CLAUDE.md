@@ -24,15 +24,13 @@ bundle exec jekyll serve               # local server
 bundle exec jekyll build               # what the deploy runs (Ruby 3.4, JEKYLL_ENV=production)
 ```
 
-CI (`.github/workflows/ci.yml`, Ruby 3.4) builds against both Jekyll 3.9 and 4.3 through Appraisal, including future-dated posts:
+CI (`.github/workflows/ci.yml`) builds with the same Ruby and Jekyll as the deploy, including future-dated posts:
 
 ```bash
-bundle exec appraisal install
-bundle exec appraisal jekyll build --future
-bundle exec appraisal jekyll-4 jekyll build --future   # one Jekyll version only
+bundle exec jekyll build --future
 ```
 
-`Gemfile.lock` is not committed. `appraisal install` writes a `gemfiles/` directory that is not ignored by git, so don't commit it.
+`Gemfile.lock` is not committed, so every build uses the latest gems the Gemfile allows. The theme's `Appraisals` file and `appraisal` gem were removed; a theme sync can bring them back.
 
 ## Architecture
 
