@@ -2,6 +2,10 @@
 
 source "https://rubygems.org"
 
+# The deploy's Ruby version. Dependabot reads it to choose gems, and `bundle install` and
+# `bundle update` refuse any other version.
+ruby "~> 3.4.0"
+
 # Windows and JRuby does not include zoneinfo files, so bundle the tzinfo-data gem
 # and associated library.
 platforms :mingw, :x64_mingw, :mswin, :jruby do

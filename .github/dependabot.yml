@@ -1,0 +1,16 @@
+version: 2
+updates:
+  - package-ecosystem: bundler
+    directory: "/"
+    schedule:
+      interval: weekly
+    # Most gems in Gemfile.lock are dependencies of Jekyll, which are skipped by default.
+    allow:
+      - dependency-type: all
+    # Leave the version ranges in the gemspec alone.
+    versioning-strategy: lockfile-only
+    # One pull request for all the updates.
+    groups:
+      gems:
+        patterns:
+          - "*"
