@@ -30,7 +30,7 @@ CI (`.github/workflows/ci.yml`) builds with the same Ruby and Jekyll as the depl
 bundle exec jekyll build --future
 ```
 
-`Gemfile.lock` is not committed, so every build uses the latest gems the Gemfile allows. The theme's `Appraisals` file and `appraisal` gem were removed; a theme sync can bring them back.
+`Gemfile.lock` pins every gem, and CI and the deploy fail if it doesn't match the `Gemfile` and the gemspec. After changing either one, including the theme version in a sync, run `bundle install` and commit the lock. To update gems, run `bundle update` with Ruby 3.4: other versions can lock `google-protobuf` builds that 3.4 can't install. The theme's `Appraisals` file and `appraisal` gem were removed; a theme sync can bring them back.
 
 ## Architecture
 
