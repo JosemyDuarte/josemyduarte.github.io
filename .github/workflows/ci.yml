@@ -5,15 +5,15 @@ jobs:
     name: Build Jekyll
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: '3.4'
       - name: Install dependencies
-        run: bundle install && bundle exec appraisal install
+        run: bundle install
       - name: Setup Pages
         id: configure-pages
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
       - name: Setup CI config
         run: |
           echo "---" > _config_ci.yml
@@ -21,6 +21,6 @@ jobs:
       - name: Build site
         env:
           JEKYLL_ENV: production
-        run: bundle exec appraisal jekyll build --future --config _config_ci.yml,_config.yml
+        run: bundle exec jekyll build --future --config _config_ci.yml,_config.yml
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5

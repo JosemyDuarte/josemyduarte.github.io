@@ -14,9 +14,7 @@ gem "wdm", "~> 0.1", :platforms => [:mingw, :x64_mingw, :mswin]
   
 gemspec
 
-# Ruby 3.4 no longer ships these with its standard library, but Liquid 4 and Jekyll 3.9 load them
-# without declaring them.
-gem "base64"
+# Ruby 3.4 no longer ships bigdecimal with its standard library, but Liquid 4 loads it without
+# declaring it.
 gem "bigdecimal"
-gem "csv"
 
