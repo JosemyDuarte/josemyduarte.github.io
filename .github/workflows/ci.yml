@@ -9,8 +9,7 @@ jobs:
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: '3.4'
-      - name: Install dependencies
-        run: bundle install
+          bundler-cache: true # installs exactly what Gemfile.lock lists, like the deploy
       - name: Setup Pages
         id: configure-pages
         uses: actions/configure-pages@v6
