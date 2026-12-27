@@ -9,7 +9,7 @@ document.addEventListener("DOMContentLoaded", function() {
   });
 
   // Search is a modal <dialog>, so the browser closes it with Escape, keeps the page behind it out
-  // of reach and gives focus back to the button that opened it. search.js finds the posts.
+  // of reach and gives focus back to whatever had it. search.js finds the posts.
   const search = document.getElementById("beautifuljekyll-search-overlay");
   if (!search) {
     return;
@@ -17,6 +17,7 @@ document.addEventListener("DOMContentLoaded", function() {
 
   document.getElementById("nav-search-link").addEventListener("click", function() {
     const input = document.getElementById("nav-search-input");
+    this.focus(); // Safari doesn't focus a clicked button, so closing wouldn't return to it
     search.showModal();
     input.focus();
     input.select();
