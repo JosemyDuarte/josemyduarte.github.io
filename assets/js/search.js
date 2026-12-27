@@ -1,5 +1,5 @@
 // Full-text search over assets/data/searchcorpus.json, which is downloaded the first time search opens.
-// Opening, closing and keyboard focus are handled in beautifuljekyll.js.
+// Opening and closing are handled in beautifuljekyll.js.
 
 (function() {
   const overlay = document.getElementById("beautifuljekyll-search-overlay");

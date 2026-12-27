@@ -1161,13 +1161,25 @@ pre {
 
 #beautifuljekyll-search-overlay {
   font-family: var(--header-font);
-  display: none;
-  z-index: 999999;
   position: fixed;
   inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
   overflow-y: auto;
+  color: inherit;
   background: var(--page-col);
+  border: 0;
   padding: 1rem;
+}
+/* Browsers hide a closed dialog already, except old ones that don't know the element */
+#beautifuljekyll-search-overlay:not([open]) {
+  display: none;
+}
+body:has(#beautifuljekyll-search-overlay[open]) {
+  overflow: hidden;
 }
 #search-panel {
   max-width: 41rem;
