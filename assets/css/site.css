@@ -128,3 +128,82 @@ pre {
     background-image: none;
   }
 }
+
+/* --- Type scale ---
+   Body text is 18px. The theme's h3 (20px) and h2 (24px) sat too close to it and to each other, so
+   on a long post the subsections barely stood out from bold body text. Each level is now about 1.25
+   times the one below: 18, 22, 26 (28 on wider screens), up to the 35/50px titles. */
+h2 {
+  font-size: 1.625rem;
+}
+h3 {
+  font-size: 1.375rem;
+}
+@media (min-width: 768px) {
+  h2 {
+    font-size: 1.75rem;
+  }
+}
+
+/* --- Post and page headers --- */
+
+/* The subtitle was 27px: larger than the section headings, and on phones close to the 35px title.
+   It is secondary to the title, so it now uses the size and grey of the subtitles on the home page
+   list, scaled up for the header. */
+.intro-header .post-heading .post-subheading,
+.intro-header .page-heading .page-subheading {
+  font-size: 1.375rem;
+  line-height: 1.3;
+  font-weight: 400;
+  color: var(--mid-col);
+}
+@media (min-width: 768px) {
+  .intro-header .post-heading .post-subheading,
+  .intro-header .page-heading .page-subheading {
+    font-size: 1.5rem;
+  }
+}
+
+/* The byline, date and read time were the size of the body text, in italics. They now match the
+   dates on the home and topics pages: smaller and upright, but in the same grey. */
+.post-heading .post-meta {
+  font-size: 0.9375rem;
+  font-style: normal;
+}
+
+/* Page titles (Topics, About me) were 80px and centred: larger than any post title, and off the
+   left edge that the text below them starts from. They now match the post titles. */
+.intro-header .page-heading {
+  text-align: left;
+}
+.intro-header .page-heading h1 {
+  font-size: 2.1875rem;
+}
+.intro-header .page-heading hr.small {
+  margin-left: 0;
+}
+@media (min-width: 1200px) {
+  .intro-header .page-heading h1 {
+    font-size: 3.125rem;
+  }
+}
+
+/* --- Code --- */
+
+/* Code blocks were 14px next to 18px text, and smaller than inline code (15.75px). Wider screens
+   have room for 15px; phones keep 14px so that fewer lines scroll sideways. */
+@media (min-width: 768px) {
+  pre {
+    font-size: 0.9375rem;
+  }
+}
+
+/* --- Home page --- */
+
+/* On phones the year sits above its posts, as far from them as from the line above it. Pull it
+   down onto the list it labels. */
+@media (max-width: 767px) {
+  .post-year h2 {
+    margin-bottom: 0;
+  }
+}
